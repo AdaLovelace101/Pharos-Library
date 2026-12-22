@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading - Pharos Library</title>
+<style>
+  body { margin:0; height:100dvh; display:flex; flex-direction:column; font-family:Georgia,serif; background:#0f1b2d; color:#f4ead5; }
+  nav { display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:center; padding:8px; }
+  a { color:#e8b84b; }
+  button, select { font:inherit; padding:6px 12px; border-radius:6px; border:0; max-width:45vw; }
+  #viewer { flex:1; min-height:0; background:#fbf7ee; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html">Library</a>
+  <select id="toc" aria-label="Chapters"></select>
+  <button id="prev">Previous</button>
+  <button id="next">Next</button>
+  <a id="download" download>Download</a>
+  <span id="info"></span>
+</nav>
+<div id="viewer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/epubjs@0.3.93/dist/epub.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const id = new URLSearchParams(location.search).get("id");
+fetch("books.json").then(r => r.json()).then(async books => {
+  const info = books.find(b => b.id === id);   // only books in the catalog can be opened
+  if (!info) { $("info").textContent = "Book not found."; return; }
+  document.title = info.title + " - Pharos Library";
+  const url = "books/" + encodeURIComponent(info.file.slice(6));
+  $("download").href = url;
+  $("info").textContent = info.rights;
+  const data = await (await fetch(url)).arrayBuffer();
+  const book = ePub(data);
+  const view = book.renderTo("viewer", { width: "100%", height: "100%" });
+  const key = "place:" + id;
+  let saved;
+  try { saved = localStorage.getItem(key) || undefined; } catch {}
+  await view.display(saved);
+  view.on("relocated", loc => { try { localStorage.setItem(key, loc.start.cfi); } catch {} });
+  const turn = e => { if (e.key === "ArrowLeft") view.prev(); if (e.key === "ArrowRight") view.next(); };
+  document.onkeyup = turn;
+  view.on("keyup", turn);
+  $("prev").onclick = () => view.prev();
+  $("next").onclick = () => view.next();
+  const nav = await book.loaded.navigation;
+  $("toc").add(new Option("Chapters", ""));
+  (function add(list) { list.forEach(c => { $("toc").add(new Option(c.label.trim(), c.href)); add(c.subitems || []); }); })(nav.toc);
+  $("toc").onchange = e => e.target.value && view.display(e.target.value);
+}).catch(() => { $("info").textContent = "Sorry, this book could not be opened."; });
+</script>
+</body>
+</html>

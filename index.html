@@ -1,18 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pharos Library</title>
-  <style>
-    body { font-family: Georgia, serif; background: #0f1b2d; color: #f4ead5; text-align: center; padding: 60px 20px; }
-    h1 { color: #e8b84b; font-size: 2.5em; }
-    p { max-width: 500px; margin: 16px auto; line-height: 1.6; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pharos Library</title>
+<style>
+  body { margin:0; font-family:Georgia,serif; background:#0f1b2d; color:#f4ead5; }
+  header { text-align:center; padding:40px 16px 20px; }
+  h1 { color:#e8b84b; font-size:2.6em; margin:0; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; padding:0 16px; }
+  input, select { font:inherit; padding:12px 16px; border-radius:30px; border:0; max-width:100%; }
+  input { width:420px; }
+  #count { text-align:center; opacity:.7; }
+  main { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:24px; max-width:1100px; margin:auto; padding:16px; }
+  a.card { color:inherit; text-decoration:none; transition:transform .15s; }
+  a.card:hover { transform:translateY(-6px); }
+  .cover { aspect-ratio:2/3; width:100%; object-fit:cover; border-radius:6px; box-shadow:0 8px 18px #0008;
+           background:linear-gradient(160deg,#27466e,#152a47); display:flex; align-items:center; justify-content:center; }
+  div.cover { padding:12px; box-sizing:border-box; text-align:center; color:#e8b84b; overflow:hidden; }
+  .title { margin-top:8px; font-weight:bold; }
+  .author { font-size:.85em; opacity:.75; }
+</style>
 </head>
 <body>
-  <h1>Pharos Library</h1>
-  <p><em>A light for every reader.</em></p>
-  <p>Books that are free to read and legal to share. The first shelves are coming soon.</p>
+<header><h1>Pharos Library</h1><p><em>A light for every reader.</em></p></header>
+<div class="controls">
+  <input id="search" type="search" placeholder="Search title, author or topic">
+  <select id="subject"><option value="">All subjects</option></select>
+</div>
+<p id="count"></p>
+<main id="shelf"></main>
+<script>
+const $ = id => document.getElementById(id);
+function el(tag, cls, text) {
+  const e = document.createElement(tag); e.className = cls; if (text) e.textContent = text; return e;
+}
+fetch("books.json").then(r => r.json()).then(books => {
+  [...new Set(books.flatMap(b => b.subjects))].sort().forEach(s => $("subject").add(new Option(s, s)));
+  const cards = books.map(b => {
+    const card = el("a", "card");
+    card.href = "read.html?id=" + encodeURIComponent(b.id);
+    let cover = el("div", "cover", b.title);
+    if (b.cover) { cover = el("img", "cover"); cover.src = b.cover; cover.alt = ""; cover.loading = "lazy"; }
+    card.append(cover, el("div", "title", b.title), el("div", "author", b.author));
+    return { card, b, text: [b.title, b.author, ...b.subjects].join(" ").toLowerCase() };
+  });
+  function show() {
+    const words = $("search").value.toLowerCase().split(/\s+/);
+    const subject = $("subject").value;
+    const found = cards.filter(c => words.every(w => c.text.includes(w)) && (!subject || c.b.subjects.includes(subject)));
+    $("shelf").replaceChildren(...found.map(c => c.card));
+    $("count").textContent = found.length + (found.length === 1 ? " book" : " books");
+  }
+  $("search").oninput = $("subject").onchange = show;
+  show();
+});
+</script>
 </body>
 </html>
