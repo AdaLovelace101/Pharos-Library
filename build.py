@@ -1,5 +1,5 @@
 """Builds the website in _site/ from books/ (EPUB and PDF) plus catalog.csv."""
-import csv, json, posixpath, re, shutil, zipfile
+import csv, json, os, posixpath, re, shutil, zipfile
 from pathlib import Path
 from urllib.parse import quote, unquote
 import xml.etree.ElementTree as ET
@@ -106,6 +106,13 @@ def main():
     (OUT / "catalog.json").write_text(json.dumps(rows), encoding="utf-8")
     for page in ("index.html", "read.html", "watch.html", "librarian.html", "style.css", "pharos-logo.svg"):
         shutil.copy(page, OUT / page)
+    if os.environ.get("GITHUB_ACTIONS"):   # the public site gets no Librarian's desk
+        (OUT / "librarian.html").unlink()
+        home = OUT / "index.html"
+        link = r'\s*(&middot;)?\s*<a href="librarian\.html">[^<]*</a>'
+        home.write_text(re.sub(link, "", home.read_text(encoding="utf-8")), encoding="utf-8")
+    if Path("audio.json").exists():
+        shutil.copy("audio.json", OUT / "audio.json")
     print(f"Built site with {sum(b['type'] == 'book' for b in books)} books and {sum(b['type'] == 'movie' for b in books)} movies")
 
 if __name__ == "__main__":

@@ -12,6 +12,9 @@
   button, select, textarea { font:inherit; font-size:.95rem; color:#f5ecd9; background:#14233b; border:1px solid #33486a; border-radius:8px; padding:6px 12px; }
   button { cursor:pointer; }
   #toc { max-width:40vw; }
+  #player { padding:0 10px 8px; text-align:center; }
+  #player iframe { width:min(640px,100%); height:200px; border:0; border-radius:8px; }
+  #player small { display:block; }
   #stage { flex:1; min-height:0; display:flex; position:relative; }
   #viewer { flex:1; min-width:0; }
   #panel { position:absolute; top:0; right:0; bottom:0; z-index:4; width:min(340px,100%); overflow:auto; padding:14px; background:#14233b; }
@@ -35,8 +38,10 @@
   <button id="bigger" aria-label="Larger text">A+</button>
   <select id="theme" aria-label="Page color"><option value="paper">Paper</option><option value="sepia">Sepia</option><option value="dark">Dark</option></select>
   <button id="notesButton">Notes</button>
+  <button id="listen" aria-expanded="false" aria-controls="player" hidden>Listen</button>
   <a id="download" download>Download</a>
 </nav>
+<div id="player" hidden></div>
 <div id="stage">
   <div id="viewer"></div>
   <aside id="panel" hidden>
@@ -63,6 +68,27 @@ fetch("books.json").then(r => r.json()).then(async books => {
   save("recent", [id, ...load("recent", []).filter(x => x !== id)].slice(0, 12));
   const url = info.file;
   $("download").href = url;
+  // Audiobook: matches come from fetch_audio.py. The text still works if there are none.
+  fetch("audio.json").then(r => r.ok ? r.json() : {}).then(audio => {
+    const ia = audio[decodeURIComponent(info.file)];
+    if (!ia || !/^[\w.\-]+$/.test(ia)) return;
+    $("listen").hidden = false;
+    $("listen").onclick = () => {
+      const opening = $("player").hidden;
+      if (!$("player").firstChild) {
+        const frame = document.createElement("iframe");
+        frame.src = "https://archive.org/embed/" + ia + "?playlist=1&list_height=150";
+        frame.title = "Audiobook of " + info.title; frame.allow = "autoplay";
+        const credit = document.createElement("small");
+        credit.textContent = "Read by LibriVox volunteers, hosted by the Internet Archive.";
+        $("player").append(frame, credit);
+      }
+      $("player").hidden = !opening;          // hiding keeps it playing
+      $("listen").textContent = opening ? "Hide player" : "Listen";
+      $("listen").setAttribute("aria-expanded", opening);
+      dispatchEvent(new Event("resize"));
+    };
+  }).catch(() => {});
   const book = ePub(await (await fetch(url)).arrayBuffer());
   const view = book.renderTo("viewer", { width:"100%", height:"100%" });
   let notes = load("notes:" + id, []), pending = null, size = load("size", 100);

@@ -1,12 +1,20 @@
-# Pharos-Library
-A light for every reader.  Inspired by the great Library of Alexandria and its lighthouse, Pharos Library brings books together in one place where knowledge is shared, not locked away. Every title is free to read and legal to share, from timeless classics to openly licensed works. Come in, explore, and take something with you.
+# Pharos Library
+
+*A light for every reader.*
+
+The Library of Alexandria set out to gather the world's knowledge. Its city's lighthouse, the Pharos, guided people in. This library borrows from both.
+
+You'll find old favorites, practical how-to books and a few surprises. Everything is free, and we only include works we can legally share (public domain status is based on US law).
+
+Pull something off the shelf and stay a while.
+
 ## Special thanks
 
-Pharos Library is possible because of people who share knowledge freely.
+None of this would exist without people who share their work freely:
 
-- [Project Gutenberg](https://www.gutenberg.org/) and its volunteers, for public domain ebooks
-- [LibriVox](https://librivox.org/) and its volunteer readers, for free audiobooks
-- [Internet Archive](https://archive.org/), for hosting movies and recordings
-- [epub.js](https://github.com/futurepress/epub.js) and [JSZip](https://github.com/Stuk/jszip), which power the reader
+- [Project Gutenberg](https://www.gutenberg.org/) and its volunteers, for the ebooks
+- [LibriVox](https://librivox.org/) readers, for lending their voices
+- The [Internet Archive](https://archive.org/), for hosting movies and recordings
+- [epub.js](https://github.com/futurepress/epub.js) and [JSZip](https://github.com/Stuk/jszip), which run the reader
 
-Pharos Library is an independent project and is not affiliated with or endorsed by these organizations.
+Pharos Library is an independent project, not affiliated with or endorsed by any of them.
