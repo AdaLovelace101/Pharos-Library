@@ -5,53 +5,144 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reading - Pharos Library</title>
 <style>
-  body { margin:0; height:100dvh; display:flex; flex-direction:column; font-family:Georgia,serif; background:#0f1b2d; color:#f4ead5; }
-  nav { display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:center; padding:8px; }
-  a { color:#e8b84b; }
-  button, select { font:inherit; padding:6px 12px; border-radius:6px; border:0; max-width:45vw; }
-  #viewer { flex:1; min-height:0; background:#fbf7ee; }
+  * { box-sizing:border-box; }
+  body { margin:0; height:100dvh; display:flex; flex-direction:column; font-family:Georgia,serif; background:#0c1626; color:#f5ecd9; }
+  nav { display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:center; padding:10px; }
+  a { color:#ecc265; }
+  button, select, textarea { font:inherit; font-size:.95rem; color:#f5ecd9; background:#14233b; border:1px solid #33486a; border-radius:8px; padding:6px 12px; }
+  button { cursor:pointer; }
+  #toc { max-width:40vw; }
+  #stage { flex:1; min-height:0; display:flex; position:relative; }
+  #viewer { flex:1; min-width:0; }
+  #panel { position:absolute; top:0; right:0; bottom:0; z-index:4; width:min(340px,100%); overflow:auto; padding:14px; background:#14233b; }
+  .note { border-left:5px solid; padding:4px 10px; margin-bottom:18px; }
+  .note q { display:block; font-style:italic; margin-bottom:6px; }
+  .note textarea { width:100%; background:#0c1626; }
+  #bar { position:absolute; bottom:14px; left:50%; transform:translateX(-50%); display:flex; gap:8px; align-items:center;
+         background:#14233b; padding:8px 12px; border-radius:999px; box-shadow:0 8px 24px #000a; white-space:nowrap; z-index:5; }
+  .swatch { width:30px; height:30px; border-radius:50%; padding:0; }
+  [hidden] { display:none !important; }
+  @media (max-width:700px) { #panel { width:100%; } }
 </style>
 </head>
 <body>
 <nav>
-  <a href="index.html">Library</a>
+  <a href="index.html">&larr; Library</a>
   <select id="toc" aria-label="Chapters"></select>
   <button id="prev">Previous</button>
   <button id="next">Next</button>
+  <button id="smaller" aria-label="Smaller text">A-</button>
+  <button id="bigger" aria-label="Larger text">A+</button>
+  <select id="theme" aria-label="Page color"><option value="paper">Paper</option><option value="sepia">Sepia</option><option value="dark">Dark</option></select>
+  <button id="notesButton">Notes</button>
   <a id="download" download>Download</a>
-  <span id="info"></span>
 </nav>
-<div id="viewer"></div>
+<div id="stage">
+  <div id="viewer"></div>
+  <aside id="panel" hidden>
+    <button id="close">Close</button> <button id="export">Save notes to a file</button>
+    <p><small>Highlights and notes are saved in this browser only.</small></p>
+    <div id="list"></div>
+  </aside>
+  <div id="bar" hidden><span>Highlight:</span><span id="colors"></span><button id="addNote">Add note</button><button id="cancel">Cancel</button></div>
+</div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/epubjs@0.3.93/dist/epub.min.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const id = new URLSearchParams(location.search).get("id");
+const COLORS = { yellow:"#ffd84d", green:"#7ed67e", blue:"#6bb8ff", pink:"#ff8fc0" };
+const THEMES = { paper:["#fbf7ee","#222222"], sepia:["#f1e3c6","#3d2f1e"], dark:["#161b22","#d8d8d8"] };
+const load = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
+const save = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} };
+
 fetch("books.json").then(r => r.json()).then(async books => {
   const info = books.find(b => b.id === id);   // only books in the catalog can be opened
-  if (!info) { $("info").textContent = "Book not found."; return; }
+  if (!info) { $("viewer").textContent = "Book not found."; return; }
   document.title = info.title + " - Pharos Library";
-  const url = "books/" + encodeURIComponent(info.file.slice(6));
+  save("recent", [id, ...load("recent", []).filter(x => x !== id)].slice(0, 12));
+  const url = info.file;
   $("download").href = url;
-  $("info").textContent = info.rights;
-  const data = await (await fetch(url)).arrayBuffer();
-  const book = ePub(data);
-  const view = book.renderTo("viewer", { width: "100%", height: "100%" });
-  const key = "place:" + id;
-  let saved;
-  try { saved = localStorage.getItem(key) || undefined; } catch {}
-  await view.display(saved);
-  view.on("relocated", loc => { try { localStorage.setItem(key, loc.start.cfi); } catch {} });
-  const turn = e => { if (e.key === "ArrowLeft") view.prev(); if (e.key === "ArrowRight") view.next(); };
+  const book = ePub(await (await fetch(url)).arrayBuffer());
+  const view = book.renderTo("viewer", { width:"100%", height:"100%" });
+  let notes = load("notes:" + id, []), pending = null, size = load("size", 100);
+
+  function paint(n) {
+    view.annotations.remove(n.cfi, "highlight");
+    view.annotations.highlight(n.cfi, {}, () => openPanel(), "hl",
+      { fill:COLORS[n.color], "fill-opacity":"0.4", "mix-blend-mode": $("theme").value === "dark" ? "screen" : "multiply" });
+  }
+  function look() {
+    const [paper, ink] = THEMES[$("theme").value];
+    $("viewer").style.background = paper;
+    view.themes.override("color", ink, true);
+    view.themes.override("background", paper, true);
+    view.themes.fontSize(size + "%");
+    setTimeout(() => notes.forEach(paint), 100);
+    save("theme", $("theme").value); save("size", size);
+  }
+  function store() { save("notes:" + id, notes); drawList(); }
+  function drawList() {
+    $("list").replaceChildren(...notes.map(n => {
+      const box = document.createElement("div"); box.className = "note"; box.style.borderColor = COLORS[n.color];
+      const quote = document.createElement("q"); quote.textContent = n.text;
+      const area = document.createElement("textarea"); area.rows = 3; area.placeholder = "Your note"; area.value = n.note;
+      area.oninput = () => { n.note = area.value; save("notes:" + id, notes); };
+      const go = document.createElement("button"); go.textContent = "Go to";
+      go.onclick = () => { view.display(n.cfi); if (innerWidth <= 700) $("panel").hidden = true; };
+      const remove = document.createElement("button"); remove.textContent = "Delete";
+      remove.onclick = () => { view.annotations.remove(n.cfi, "highlight"); notes = notes.filter(x => x !== n); store(); };
+      box.append(quote, area, go, " ", remove);
+      return box;
+    }));
+    if (!notes.length) $("list").textContent = "Select some text in the book to highlight it.";
+  }
+  function openPanel() { drawList(); $("panel").hidden = false; }
+  function clearSelection() { view.getContents().forEach(c => c.window.getSelection().removeAllRanges()); pending = null; $("bar").hidden = true; }
+  function add(color) {
+    if (!pending) return;
+    let n = notes.find(x => x.cfi === pending.cfi);
+    if (!n) notes.push(n = { ...pending, note:"" });
+    n.color = color;
+    paint(n); store(); clearSelection();
+  }
+  for (const [name, hex] of Object.entries(COLORS)) {
+    const b = document.createElement("button"); b.className = "swatch"; b.style.background = hex; b.title = name;
+    b.setAttribute("aria-label", "Highlight " + name); b.onclick = () => add(name);
+    $("colors").append(b, " ");
+  }
+  view.on("selected", (cfi, contents) => {
+    const text = contents.window.getSelection().toString().trim();
+    if (text) { pending = { cfi, text:text.slice(0, 1000) }; $("bar").hidden = false; }
+  });
+  $("addNote").onclick = () => { add("yellow"); openPanel(); $("list").lastChild?.querySelector("textarea")?.focus(); };
+  $("cancel").onclick = clearSelection;
+  $("notesButton").onclick = () => $("panel").hidden ? openPanel() : $("panel").hidden = true;
+  $("close").onclick = () => $("panel").hidden = true;
+  $("export").onclick = () => {
+    const body = info.title + " by " + info.author + "\n\n" + notes.map(n => `"${n.text}"\n${n.note}\n`).join("\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([body], { type:"text/plain" }));
+    a.download = id + " notes.txt"; a.click(); URL.revokeObjectURL(a.href);
+  };
+
+  $("theme").value = load("theme", "paper");
+  await view.display(load("place:" + id, undefined));
+  look();
+  view.on("relocated", loc => save("place:" + id, loc.start.cfi));
+  const turn = e => { if (e.target.tagName === "TEXTAREA") return; if (e.key === "ArrowLeft") view.prev(); if (e.key === "ArrowRight") view.next(); };
   document.onkeyup = turn;
   view.on("keyup", turn);
   $("prev").onclick = () => view.prev();
   $("next").onclick = () => view.next();
+  $("theme").onchange = look;
+  $("smaller").onclick = () => { size = Math.max(70, size - 10); look(); };
+  $("bigger").onclick = () => { size = Math.min(200, size + 10); look(); };
   const nav = await book.loaded.navigation;
   $("toc").add(new Option("Chapters", ""));
-  (function add(list) { list.forEach(c => { $("toc").add(new Option(c.label.trim(), c.href)); add(c.subitems || []); }); })(nav.toc);
+  (function walk(list) { list.forEach(c => { $("toc").add(new Option(c.label.trim(), c.href)); walk(c.subitems || []); }); })(nav.toc);
   $("toc").onchange = e => e.target.value && view.display(e.target.value);
-}).catch(() => { $("info").textContent = "Sorry, this book could not be opened."; });
+}).catch(() => { $("viewer").textContent = "Sorry, this book could not be opened."; });
 </script>
 </body>
 </html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Librarian's desk - Pharos Library</title>
+<link rel="stylesheet" href="style.css">
+<style> main { max-width:1100px; margin:auto; padding:20px; } </style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; Library</a></p>
+  <h1>Librarian's desk</h1>
+  <p>Click a record to edit it. When you are done, press <b>Download catalog.csv</b>, put that file in your project folder in place of the old one, then commit and push. Visitors can open this page, but they cannot change your library.</p>
+  <div class="toolbar">
+    <span class="count" id="count"></span>
+    <input id="search" type="search" placeholder="Find a record" aria-label="Find a record">
+    <label><input id="needs" type="checkbox"> Needs attention</label>
+    <button id="addMovie">Add a movie</button>
+    <button id="download" class="primary">Download catalog.csv</button>
+    <button id="discard">Discard my edits</button>
+  </div>
+  <table><thead><tr><th>Title</th><th>Author</th><th>Shelf</th><th>Call number</th></tr></thead><tbody id="rows"></tbody></table>
+</main>
+<dialog id="editor"></dialog>
+<script>
+const $ = id => document.getElementById(id);
+const FIELDS = ["id","type","title","author","year","shelf","tags","call_number","description","video"];
+const LABELS = { title:"Title", author:"Author", year:"Year", shelf:"Shelf", tags:"Tags (separate with ;)", call_number:"Call number", description:"Description" };
+let edits = {};
+try { edits = JSON.parse(localStorage.getItem("catalogEdits")) || {}; } catch {}
+const keep = () => { try { localStorage.setItem("catalogEdits", JSON.stringify(edits)); } catch {} };
+function el(tag, props = {}, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; }
+
+Promise.all(["books.json","catalog.json"].map(f => fetch(f).then(r => r.json()))).then(([books, saved]) => {
+  const catalog = Object.fromEntries(saved.map(r => [r.id, r]));
+  function records() {
+    const map = new Map(books.map(b => [b.id, { ...b, tags:b.tags.join("; ") }]));
+    for (const [id, e] of Object.entries(edits)) map.set(id, { author:"Unknown", shelf:"Movies", tags:"", title:id, call_number:"", ...map.get(id), ...e });
+    return [...map.values()];
+  }
+  function draw() {
+    const q = $("search").value.toLowerCase();
+    const list = records().filter(b => (b.title + " " + b.author + " " + b.shelf + " " + b.tags).toLowerCase().includes(q)
+      && (!$("needs").checked || b.author === "Unknown" || !b.tags || b.shelf === "General"));
+    $("count").textContent = list.length + " records, " + Object.keys(edits).length + " edited";
+    $("rows").replaceChildren(...list.slice(0, 300).map(b => el("tr", { onclick:() => edit(b) },
+      el("td", {}, el("button", { className:"card" }, (edits[b.id] ? "* " : "") + b.title)), el("td", {}, b.author), el("td", {}, b.shelf), el("td", {}, b.call_number || ""))));
+  }
+  function form(title, fields, onSave) {
+    const d = $("editor"), inputs = {};
+    const rows = fields.map(([name, label, value]) => {
+      const i = el(name === "description" ? "textarea" : "input", { value:value || "" });
+      if (name === "description") i.rows = 4;
+      if (name === "shelf") i.setAttribute("list", "shelfNames");
+      inputs[name] = i;
+      return el("label", { className:"field" }, label, i);
+    });
+    const names = el("datalist", { id:"shelfNames" }, ...[...new Set(records().map(b => b.shelf))].map(s => el("option", { value:s })));
+    d.replaceChildren(el("h2", {}, title), ...rows, names,
+      el("button", { className:"primary", onclick:() => { if (onSave(Object.fromEntries(Object.entries(inputs).map(([k, i]) => [k, i.value.trim()]))) !== false) { keep(); d.close(); draw(); } } }, "Save"),
+      " ", el("button", { onclick:() => d.close() }, "Cancel"));
+    d.showModal();
+  }
+  function edit(b) {
+    form("Edit record", Object.entries(LABELS).map(([k, v]) => [k, v, b[k]]), values => {
+      for (const k of Object.keys(values)) if (values[k] !== String(b[k] || "")) (edits[b.id] ??= {})[k] = values[k];
+    });
+  }
+  $("addMovie").onclick = () => form("Add a movie", [["link","Internet Archive link"],["title","Title"],["author","Director"],["year","Year"],["tags","Tags (separate with ;)"],["description","Description"]], v => {
+    const match = v.link.match(/archive\.org\/(?:details|embed)\/([\w.\-]+)/);
+    if (!match || !v.title) { alert("Paste a link like https://archive.org/details/NAME and give it a title."); return false; }
+    const { link, ...rest } = v;
+    edits["movie-" + match[1]] = { ...rest, id:"movie-" + match[1], type:"movie", video:match[1], shelf:"Movies" };
+  });
+  $("download").onclick = () => {
+    const out = structuredClone(catalog);
+    for (const [id, e] of Object.entries(edits)) out[id] = { type:"book", ...out[id], ...e, id };
+    const cell = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const csv = [FIELDS.join(","), ...Object.values(out).map(r => FIELDS.map(f => cell(r[f])).join(","))].join("\r\n");
+    const a = el("a", { href:URL.createObjectURL(new Blob(["\ufeff" + csv], { type:"text/csv" })), download:"catalog.csv" });
+    a.click(); URL.revokeObjectURL(a.href);
+  };
+  $("discard").onclick = () => { if (confirm("Discard all edits you have not published?")) { edits = {}; keep(); draw(); } };
+  $("search").oninput = $("needs").onchange = draw;
+  draw();
+}).catch(() => { $("count").textContent = "The catalog could not be loaded."; });
+</script>
+</body>
+</html>

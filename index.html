@@ -4,57 +4,121 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pharos Library</title>
-<style>
-  body { margin:0; font-family:Georgia,serif; background:#0f1b2d; color:#f4ead5; }
-  header { text-align:center; padding:40px 16px 20px; }
-  h1 { color:#e8b84b; font-size:2.6em; margin:0; }
-  .controls { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; padding:0 16px; }
-  input, select { font:inherit; padding:12px 16px; border-radius:30px; border:0; max-width:100%; }
-  input { width:420px; }
-  #count { text-align:center; opacity:.7; }
-  main { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:24px; max-width:1100px; margin:auto; padding:16px; }
-  a.card { color:inherit; text-decoration:none; transition:transform .15s; }
-  a.card:hover { transform:translateY(-6px); }
-  .cover { aspect-ratio:2/3; width:100%; object-fit:cover; border-radius:6px; box-shadow:0 8px 18px #0008;
-           background:linear-gradient(160deg,#27466e,#152a47); display:flex; align-items:center; justify-content:center; }
-  div.cover { padding:12px; box-sizing:border-box; text-align:center; color:#e8b84b; overflow:hidden; }
-  .title { margin-top:8px; font-weight:bold; }
-  .author { font-size:.85em; opacity:.75; }
-</style>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="pharos-logo.svg">
+<style> .brand { font-family:"Trajan Pro",Cinzel,Georgia,serif; font-weight:normal; letter-spacing:.18em; } .brand small { display:block; font-size:.42em; color:var(--cream); letter-spacing:.55em; } </style>
 </head>
 <body>
-<header><h1>Pharos Library</h1><p><em>A light for every reader.</em></p></header>
-<div class="controls">
-  <input id="search" type="search" placeholder="Search title, author or topic">
-  <select id="subject"><option value="">All subjects</option></select>
+<header>
+  <img src="pharos-logo.svg" alt="" width="96" height="96">
+  <h1 class="brand">PHAROS <small>LIBRARY</small></h1>
+  <p>In the spirit of Alexandria</p>
+  <input id="search" class="search" type="search" placeholder="Search title, author, tag or call number" aria-label="Search the catalog">
+</header>
+<div class="layout">
+  <aside>
+    <h3>Shelves</h3><div id="shelves"></div>
+    <h3 id="tags-title">Popular tags</h3><div id="tags"></div>
+  </aside>
+  <main>
+    <div class="toolbar">
+      <span class="count" id="count"></span>
+      <select id="sort" aria-label="Sort"><option value="title">By title</option><option value="author">By author</option><option value="call_number">By call number</option></select>
+      <button id="view">List view</button>
+      <button id="clear">Clear filters</button>
+    </div>
+    <div class="letters" id="letters" aria-label="Author last name starts with"></div>
+    <div class="warning" id="warning" hidden>These are historical books. Some first aid, food and safety advice in old books is wrong or dangerous today. Check a current source before relying on it.</div>
+    <div id="results"></div>
+    <p><button id="more">Show more</button></p>
+  </main>
 </div>
-<p id="count"></p>
-<main id="shelf"></main>
+<dialog id="record"></dialog>
+<footer>Free to read. Rights are noted on each record. &middot; <a href="librarian.html">Librarian's desk</a></footer>
 <script>
 const $ = id => document.getElementById(id);
-function el(tag, cls, text) {
-  const e = document.createElement(tag); e.className = cls; if (text) e.textContent = text; return e;
-}
+const STEP = 60;
+const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+function el(tag, props = {}, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; }
+const surname = b => (b.author.split(",")[0].trim().split(/\s+/).pop() || "");
+const state = { shelf:"", tag:"", letter:"", view:load("view", "grid"), shown:STEP };
+
 fetch("books.json").then(r => r.json()).then(books => {
-  [...new Set(books.flatMap(b => b.subjects))].sort().forEach(s => $("subject").add(new Option(s, s)));
-  const cards = books.map(b => {
-    const card = el("a", "card");
-    card.href = "read.html?id=" + encodeURIComponent(b.id);
-    let cover = el("div", "cover", b.title);
-    if (b.cover) { cover = el("img", "cover"); cover.src = b.cover; cover.alt = ""; cover.loading = "lazy"; }
-    card.append(cover, el("div", "title", b.title), el("div", "author", b.author));
-    return { card, b, text: [b.title, b.author, ...b.subjects].join(" ").toLowerCase() };
-  });
-  function show() {
-    const words = $("search").value.toLowerCase().split(/\s+/);
-    const subject = $("subject").value;
-    const found = cards.filter(c => words.every(w => c.text.includes(w)) && (!subject || c.b.subjects.includes(subject)));
-    $("shelf").replaceChildren(...found.map(c => c.card));
-    $("count").textContent = found.length + (found.length === 1 ? " book" : " books");
+  const text = new Map(books.map(b => [b, [b.title, b.author, b.shelf, b.call_number, b.year, ...b.tags, ...b.subjects].join(" ").toLowerCase()]));
+  let saved = load("mylist", []);
+  const SPECIAL = ["My list", "Continue reading"];
+
+  function cover(b) {
+    const hue = [...b.title].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 360, 0);
+    const d = el("div", { className:"cover" }, b.title);
+    d.style.background = `linear-gradient(160deg,hsl(${hue} 40% 28%),hsl(${hue} 45% 14%))`;
+    if (!b.cover) return d;
+    return el("img", { className:"cover", src:b.cover, alt:"", loading:"lazy", onerror:e => e.target.replaceWith(d) });
   }
-  $("search").oninput = $("subject").onchange = show;
-  show();
-});
+  function openRecord(b) {
+    const d = $("record"), isSaved = saved.includes(b.id);
+    const go = b.type === "movie" ? el("a", { className:"button primary", href:"watch.html?id=" + encodeURIComponent(b.id) }, "Watch")
+      : b.format === "pdf" ? el("a", { className:"button primary", href:b.file }, "Read")
+      : el("a", { className:"button primary", href:"read.html?id=" + encodeURIComponent(b.id) }, "Read");
+    const keep = el("button", { onclick:() => { saved = isSaved ? saved.filter(x => x !== b.id) : [b.id, ...saved]; save("mylist", saved); draw(); openRecord(b); } }, isSaved ? "Remove from my list" : "Add to my list");
+    const tags = b.tags.slice(0, 12).map(t => el("button", { className:"tag", onclick:() => { reset(); state.tag = t; d.close(); draw(); } }, t));
+    d.replaceChildren(
+      el("h2", {}, b.title),
+      el("p", {}, el("button", { className:"tag", onclick:() => { reset(); $("search").value = b.author; d.close(); draw(); } }, b.author), b.year ? " " + b.year : ""),
+      el("p", { className:"meta" }, `${b.shelf} · Call number ${b.call_number}`),
+      el("p", {}, b.description || ""),
+      el("div", {}, ...tags),
+      el("p", { className:"meta" }, b.rights),
+      el("p", {}, go, " ", keep, " ", el("button", { onclick:() => d.close() }, "Close")));
+    if (!d.open) d.showModal();
+  }
+  function reset() { state.shelf = state.tag = state.letter = ""; state.shown = STEP; $("search").value = ""; }
+  function list(name) { return (name === "My list" ? saved : load("recent", [])).map(id => books.find(b => b.id === id)).filter(Boolean); }
+
+  function draw() {
+    const names = [...new Set(books.map(b => b.shelf))].sort();
+    const shelfButton = (label, value, n) => { const b = el("button", { onclick:() => { state.shelf = value; state.tag = state.letter = ""; state.shown = STEP; draw(); } }, el("span", {}, label), el("span", {}, String(n)));
+      b.setAttribute("aria-pressed", state.shelf === value); return b; };
+    $("shelves").replaceChildren(shelfButton("Everything", "", books.length), ...names.map(s => shelfButton(s, s, books.filter(b => b.shelf === s).length)),
+      ...SPECIAL.map(s => shelfButton(s, s, list(s).length)));
+
+    const pool = SPECIAL.includes(state.shelf) ? list(state.shelf) : books.filter(b => !state.shelf || b.shelf === state.shelf);
+    const count = {};
+    pool.forEach(b => b.tags.forEach(t => count[t] = (count[t] || 0) + 1));
+    const top = Object.keys(count).sort((a, b) => count[b] - count[a]).slice(0, 14);
+    if (state.tag && !top.includes(state.tag)) top.unshift(state.tag);
+    $("tags").replaceChildren(...top.map(t => { const b = el("button", { onclick:() => { state.tag = state.tag === t ? "" : t; state.shown = STEP; draw(); } }, el("span", {}, t), el("span", {}, String(count[t] || 0)));
+      b.setAttribute("aria-pressed", state.tag === t); return b; }));
+
+    $("letters").replaceChildren(...["", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map(l => { const b = el("button", { onclick:() => { state.letter = l; state.shown = STEP; draw(); } }, l || "All");
+      b.setAttribute("aria-pressed", state.letter === l); return b; }));
+
+    const words = $("search").value.toLowerCase().split(/[\s,]+/), key = $("sort").value;
+    const found = pool.filter(b => words.every(w => text.get(b).includes(w)) && (!state.tag || b.tags.includes(state.tag))
+        && (!state.letter || surname(b).toUpperCase().startsWith(state.letter)));
+    if (state.shelf !== "Continue reading")
+      found.sort((a, b) => (key === "author" ? surname(a).localeCompare(surname(b)) : a[key].localeCompare(b[key])) || a.title.localeCompare(b.title));
+    const page = found.slice(0, state.shown);
+
+    if (!found.length) $("results").replaceChildren(el("p", {}, "Nothing matches. Try fewer words or clear the filters."));
+    else if (state.view === "grid") $("results").replaceChildren(el("div", { className:"grid" }, ...page.map(b =>
+      el("button", { className:"card", onclick:() => openRecord(b) }, cover(b), el("span", { className:"title" }, b.title), el("span", { className:"meta" }, b.author)))));
+    else $("results").replaceChildren(el("table", {},
+      el("thead", {}, el("tr", {}, ...["Title", "Author", "Shelf", "Call number"].map(h => el("th", {}, h)))),
+      el("tbody", {}, ...page.map(b => el("tr", { onclick:() => openRecord(b) }, el("td", {}, el("button", { className:"card" }, b.title)), el("td", {}, b.author), el("td", {}, b.shelf), el("td", {}, b.call_number))))));
+
+    $("count").textContent = found.length + (found.length === 1 ? " item" : " items");
+    $("view").textContent = state.view === "grid" ? "List view" : "Cover view";
+    $("warning").hidden = state.shelf !== "Survival & Skills";
+    $("more").hidden = found.length <= state.shown;
+  }
+  $("search").oninput = $("sort").onchange = () => { state.shown = STEP; draw(); };
+  $("view").onclick = () => { state.view = state.view === "grid" ? "list" : "grid"; save("view", state.view); draw(); };
+  $("clear").onclick = () => { reset(); draw(); };
+  $("more").onclick = () => { state.shown += STEP; draw(); };
+  draw();
+}).catch(() => { $("count").textContent = "The catalog could not be loaded."; });
 </script>
 </body>
 </html>

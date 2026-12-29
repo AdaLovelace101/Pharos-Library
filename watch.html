@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch - Pharos Library</title>
+<link rel="stylesheet" href="style.css">
+<style> main { max-width:1000px; margin:auto; padding:20px; } iframe { width:100%; aspect-ratio:16/9; border:0; background:#000; } </style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; Library</a></p>
+  <h2 id="title">Loading...</h2>
+  <div id="screen"></div>
+  <p id="about"></p>
+  <p class="meta">Streamed from the Internet Archive.</p>
+</main>
+<script>
+const id = new URLSearchParams(location.search).get("id");
+fetch("books.json").then(r => r.json()).then(items => {
+  const m = items.find(x => x.id === id && x.type === "movie");
+  if (!m) { document.getElementById("title").textContent = "Movie not found."; return; }
+  document.title = m.title + " - Pharos Library";
+  document.getElementById("title").textContent = m.title + (m.year ? " (" + m.year + ")" : "");
+  document.getElementById("about").textContent = m.description;
+  const f = document.createElement("iframe");
+  f.src = "https://archive.org/embed/" + encodeURIComponent(m.video);
+  f.title = m.title; f.allowFullscreen = true;
+  document.getElementById("screen").append(f);
+});
+</script>
+</body>
+</html>

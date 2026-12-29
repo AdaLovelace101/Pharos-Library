@@ -1,0 +1,422 @@
+Title,Author,Published,Category,Added
+Pride and Prejudice,Jane Austen,1813,Classic fiction,FALSE
+Sense and Sensibility,Jane Austen,1811,Classic fiction,FALSE
+Emma,Jane Austen,1815,Classic fiction,FALSE
+Persuasion,Jane Austen,1817,Classic fiction,FALSE
+Mansfield Park,Jane Austen,1814,Classic fiction,FALSE
+Northanger Abbey,Jane Austen,1817,Classic fiction,FALSE
+Jane Eyre,Charlotte Brontë,1847,Classic fiction,FALSE
+Villette,Charlotte Brontë,1853,Classic fiction,FALSE
+Wuthering Heights,Emily Brontë,1847,Classic fiction,FALSE
+The Tenant of Wildfell Hall,Anne Brontë,1848,Classic fiction,FALSE
+Great Expectations,Charles Dickens,1861,Classic fiction,FALSE
+Oliver Twist,Charles Dickens,1838,Classic fiction,FALSE
+David Copperfield,Charles Dickens,1850,Classic fiction,FALSE
+A Tale of Two Cities,Charles Dickens,1859,Classic fiction,FALSE
+Bleak House,Charles Dickens,1853,Classic fiction,FALSE
+A Christmas Carol,Charles Dickens,1843,Classic fiction,FALSE
+Middlemarch,George Eliot,1871,Classic fiction,FALSE
+Silas Marner,George Eliot,1861,Classic fiction,FALSE
+The Mill on the Floss,George Eliot,1860,Classic fiction,FALSE
+Vanity Fair,William Makepeace Thackeray,1848,Classic fiction,FALSE
+Tess of the d'Urbervilles,Thomas Hardy,1891,Classic fiction,FALSE
+Far from the Madding Crowd,Thomas Hardy,1874,Classic fiction,FALSE
+The Mayor of Casterbridge,Thomas Hardy,1886,Classic fiction,FALSE
+Jude the Obscure,Thomas Hardy,1895,Classic fiction,FALSE
+North and South,Elizabeth Gaskell,1855,Classic fiction,FALSE
+The Scarlet Letter,Nathaniel Hawthorne,1850,American fiction,FALSE
+Moby-Dick,Herman Melville,1851,American fiction,FALSE
+Adventures of Huckleberry Finn,Mark Twain,1884,American fiction,FALSE
+The Adventures of Tom Sawyer,Mark Twain,1876,American fiction,FALSE
+Little Women,Louisa May Alcott,1868,American fiction,FALSE
+Uncle Tom's Cabin,Harriet Beecher Stowe,1852,American fiction,FALSE
+The Portrait of a Lady,Henry James,1881,American fiction,FALSE
+The Age of Innocence,Edith Wharton,1920,American fiction,FALSE
+Ethan Frome,Edith Wharton,1911,American fiction,FALSE
+The House of Mirth,Edith Wharton,1905,American fiction,FALSE
+The Red Badge of Courage,Stephen Crane,1895,American fiction,FALSE
+The Awakening,Kate Chopin,1899,American fiction,FALSE
+The Jungle,Upton Sinclair,1906,American fiction,FALSE
+My Ántonia,Willa Cather,1918,American fiction,FALSE
+O Pioneers!,Willa Cather,1913,American fiction,FALSE
+"Winesburg, Ohio",Sherwood Anderson,1919,American fiction,FALSE
+Main Street,Sinclair Lewis,1920,American fiction,FALSE
+Babbitt,Sinclair Lewis,1922,American fiction,FALSE
+The Great Gatsby,F. Scott Fitzgerald,1925,American fiction,FALSE
+This Side of Paradise,F. Scott Fitzgerald,1920,American fiction,FALSE
+The Sun Also Rises,Ernest Hemingway,1926,American fiction,FALSE
+A Farewell to Arms,Ernest Hemingway,1929,American fiction,FALSE
+The Sound and the Fury,William Faulkner,1929,American fiction,FALSE
+As I Lay Dying,William Faulkner,1930,American fiction,FALSE
+Mrs. Dalloway,Virginia Woolf,1925,Modern fiction,FALSE
+To the Lighthouse,Virginia Woolf,1927,Modern fiction,FALSE
+Orlando,Virginia Woolf,1928,Modern fiction,FALSE
+Ulysses,James Joyce,1922,Modern fiction,FALSE
+Dubliners,James Joyce,1914,Modern fiction,FALSE
+A Portrait of the Artist as a Young Man,James Joyce,1916,Modern fiction,FALSE
+Sons and Lovers,D. H. Lawrence,1913,Modern fiction,FALSE
+A Room with a View,E. M. Forster,1908,Modern fiction,FALSE
+Howards End,E. M. Forster,1910,Modern fiction,FALSE
+A Passage to India,E. M. Forster,1924,Modern fiction,FALSE
+Heart of Darkness,Joseph Conrad,1899,Modern fiction,FALSE
+Lord Jim,Joseph Conrad,1900,Modern fiction,FALSE
+Of Human Bondage,W. Somerset Maugham,1915,Modern fiction,FALSE
+Frankenstein,Mary Shelley,1818,Gothic and horror,FALSE
+Dracula,Bram Stoker,1897,Gothic and horror,FALSE
+The Picture of Dorian Gray,Oscar Wilde,1890,Gothic and horror,FALSE
+Strange Case of Dr Jekyll and Mr Hyde,Robert Louis Stevenson,1886,Gothic and horror,FALSE
+The Turn of the Screw,Henry James,1898,Gothic and horror,FALSE
+Carmilla,J. Sheridan Le Fanu,1872,Gothic and horror,FALSE
+The Phantom of the Opera,Gaston Leroux,1910,Gothic and horror,FALSE
+The Call of Cthulhu,H. P. Lovecraft,1928,Gothic and horror,FALSE
+The Time Machine,H. G. Wells,1895,Science fiction,FALSE
+The War of the Worlds,H. G. Wells,1898,Science fiction,FALSE
+The Invisible Man,H. G. Wells,1897,Science fiction,FALSE
+The Island of Doctor Moreau,H. G. Wells,1896,Science fiction,FALSE
+Twenty Thousand Leagues Under the Seas,Jules Verne,1870,Science fiction,FALSE
+Journey to the Center of the Earth,Jules Verne,1864,Science fiction,FALSE
+From the Earth to the Moon,Jules Verne,1865,Science fiction,FALSE
+Flatland,Edwin A. Abbott,1884,Science fiction,FALSE
+A Princess of Mars,Edgar Rice Burroughs,1917,Science fiction,FALSE
+Herland,Charlotte Perkins Gilman,1915,Science fiction,FALSE
+The Lost World,Arthur Conan Doyle,1912,Adventure,FALSE
+Treasure Island,Robert Louis Stevenson,1883,Adventure,FALSE
+Kidnapped,Robert Louis Stevenson,1886,Adventure,FALSE
+The Count of Monte Cristo,Alexandre Dumas,1846,Adventure,FALSE
+The Three Musketeers,Alexandre Dumas,1844,Adventure,FALSE
+Robinson Crusoe,Daniel Defoe,1719,Adventure,FALSE
+Gulliver's Travels,Jonathan Swift,1726,Adventure,FALSE
+The Call of the Wild,Jack London,1903,Adventure,FALSE
+White Fang,Jack London,1906,Adventure,FALSE
+King Solomon's Mines,H. Rider Haggard,1885,Adventure,FALSE
+The Last of the Mohicans,James Fenimore Cooper,1826,Adventure,FALSE
+Ivanhoe,Walter Scott,1819,Adventure,FALSE
+The Scarlet Pimpernel,Baroness Orczy,1905,Adventure,FALSE
+Tarzan of the Apes,Edgar Rice Burroughs,1912,Adventure,FALSE
+A Study in Scarlet,Arthur Conan Doyle,1887,Mystery,FALSE
+The Sign of the Four,Arthur Conan Doyle,1890,Mystery,FALSE
+The Adventures of Sherlock Holmes,Arthur Conan Doyle,1892,Mystery,FALSE
+The Hound of the Baskervilles,Arthur Conan Doyle,1902,Mystery,FALSE
+The Moonstone,Wilkie Collins,1868,Mystery,FALSE
+The Woman in White,Wilkie Collins,1860,Mystery,FALSE
+The Mysterious Affair at Styles,Agatha Christie,1920,Mystery,FALSE
+The Murder of Roger Ackroyd,Agatha Christie,1926,Mystery,FALSE
+The Murder at the Vicarage,Agatha Christie,1930,Mystery,FALSE
+The Thirty-Nine Steps,John Buchan,1915,Mystery,FALSE
+The Innocence of Father Brown,G. K. Chesterton,1911,Mystery,FALSE
+The Man Who Was Thursday,G. K. Chesterton,1908,Mystery,FALSE
+The Maltese Falcon,Dashiell Hammett,1930,Mystery,FALSE
+Red Harvest,Dashiell Hammett,1929,Mystery,FALSE
+Alice's Adventures in Wonderland,Lewis Carroll,1865,Children's,FALSE
+Through the Looking-Glass,Lewis Carroll,1871,Children's,FALSE
+The Wonderful Wizard of Oz,L. Frank Baum,1900,Children's,FALSE
+Peter and Wendy,J. M. Barrie,1911,Children's,FALSE
+The Wind in the Willows,Kenneth Grahame,1908,Children's,FALSE
+The Secret Garden,Frances Hodgson Burnett,1911,Children's,FALSE
+A Little Princess,Frances Hodgson Burnett,1905,Children's,FALSE
+Anne of Green Gables,L. M. Montgomery,1908,Children's,FALSE
+Black Beauty,Anna Sewell,1877,Children's,FALSE
+Heidi,Johanna Spyri,1881,Children's,FALSE
+The Adventures of Pinocchio,Carlo Collodi,1883,Children's,FALSE
+The Jungle Book,Rudyard Kipling,1894,Children's,FALSE
+Just So Stories,Rudyard Kipling,1902,Children's,FALSE
+Winnie-the-Pooh,A. A. Milne,1926,Children's,FALSE
+The Tale of Peter Rabbit,Beatrix Potter,1902,Children's,FALSE
+The Velveteen Rabbit,Margery Williams,1922,Children's,FALSE
+Grimms' Fairy Tales,Brothers Grimm,1812,Children's,FALSE
+Andersen's Fairy Tales,Hans Christian Andersen,1835,Children's,FALSE
+War and Peace,Leo Tolstoy,1869,World literature,FALSE
+Anna Karenina,Leo Tolstoy,1878,World literature,FALSE
+The Death of Ivan Ilyich,Leo Tolstoy,1886,World literature,FALSE
+Crime and Punishment,Fyodor Dostoevsky,1866,World literature,FALSE
+The Brothers Karamazov,Fyodor Dostoevsky,1880,World literature,FALSE
+The Idiot,Fyodor Dostoevsky,1869,World literature,FALSE
+Notes from Underground,Fyodor Dostoevsky,1864,World literature,FALSE
+Fathers and Sons,Ivan Turgenev,1862,World literature,FALSE
+Dead Souls,Nikolai Gogol,1842,World literature,FALSE
+Les Misérables,Victor Hugo,1862,World literature,FALSE
+The Hunchback of Notre-Dame,Victor Hugo,1831,World literature,FALSE
+Madame Bovary,Gustave Flaubert,1857,World literature,FALSE
+Candide,Voltaire,1759,World literature,FALSE
+The Red and the Black,Stendhal,1830,World literature,FALSE
+Swann's Way,Marcel Proust,1913,World literature,FALSE
+Don Quixote,Miguel de Cervantes,1605,World literature,FALSE
+The Metamorphosis,Franz Kafka,1915,World literature,FALSE
+The Magic Mountain,Thomas Mann,1924,World literature,FALSE
+Siddhartha,Hermann Hesse,1922,World literature,FALSE
+All Quiet on the Western Front,Erich Maria Remarque,1929,World literature,FALSE
+The Iliad,Homer,c. 700s BC,Ancient and epic,FALSE
+The Odyssey,Homer,c. 700s BC,Ancient and epic,FALSE
+The Aeneid,Virgil,c. 19 BC,Ancient and epic,FALSE
+Metamorphoses,Ovid,c. AD 8,Ancient and epic,FALSE
+Oedipus Rex,Sophocles,c. 429 BC,Ancient and epic,FALSE
+Antigone,Sophocles,c. 441 BC,Ancient and epic,FALSE
+Medea,Euripides,431 BC,Ancient and epic,FALSE
+Aesop's Fables,Aesop,Ancient,Ancient and epic,FALSE
+Beowulf,Unknown,c. 700-1000,Ancient and epic,FALSE
+The Divine Comedy,Dante Alighieri,c. 1320,Ancient and epic,FALSE
+The Canterbury Tales,Geoffrey Chaucer,c. 1400,Ancient and epic,FALSE
+The Thousand and One Nights,Various,Medieval,Ancient and epic,FALSE
+Paradise Lost,John Milton,1667,Poetry and drama,FALSE
+Hamlet,William Shakespeare,c. 1600,Poetry and drama,FALSE
+Macbeth,William Shakespeare,c. 1606,Poetry and drama,FALSE
+Romeo and Juliet,William Shakespeare,c. 1595,Poetry and drama,FALSE
+King Lear,William Shakespeare,c. 1606,Poetry and drama,FALSE
+A Midsummer Night's Dream,William Shakespeare,c. 1595,Poetry and drama,FALSE
+Leaves of Grass,Walt Whitman,1855,Poetry and drama,FALSE
+Poems,Emily Dickinson,1890,Poetry and drama,FALSE
+The Waste Land,T. S. Eliot,1922,Poetry and drama,FALSE
+Faust,Johann Wolfgang von Goethe,1808,Poetry and drama,FALSE
+The Importance of Being Earnest,Oscar Wilde,1895,Poetry and drama,FALSE
+A Doll's House,Henrik Ibsen,1879,Poetry and drama,FALSE
+Pygmalion,George Bernard Shaw,1913,Poetry and drama,FALSE
+Cyrano de Bergerac,Edmond Rostand,1897,Poetry and drama,FALSE
+The Republic,Plato,c. 375 BC,Philosophy,FALSE
+Apology,Plato,c. 390s BC,Philosophy,FALSE
+Nicomachean Ethics,Aristotle,c. 340 BC,Philosophy,FALSE
+Meditations,Marcus Aurelius,c. AD 170s,Philosophy,FALSE
+The Art of War,Sun Tzu,c. 400s BC,Philosophy,FALSE
+Tao Te Ching,Laozi,c. 300s BC,Philosophy,FALSE
+The Prince,Niccolò Machiavelli,1532,Philosophy,FALSE
+Utopia,Thomas More,1516,Philosophy,FALSE
+Leviathan,Thomas Hobbes,1651,Philosophy,FALSE
+On Liberty,John Stuart Mill,1859,Philosophy,FALSE
+Beyond Good and Evil,Friedrich Nietzsche,1886,Philosophy,FALSE
+Walden,Henry David Thoreau,1854,Philosophy,FALSE
+A Vindication of the Rights of Woman,Mary Wollstonecraft,1792,History and politics,FALSE
+Common Sense,Thomas Paine,1776,History and politics,FALSE
+The Federalist Papers,"Hamilton, Madison and Jay",1788,History and politics,FALSE
+The Wealth of Nations,Adam Smith,1776,History and politics,FALSE
+Democracy in America,Alexis de Tocqueville,1835,History and politics,FALSE
+The Histories,Herodotus,c. 430 BC,History and politics,FALSE
+The Souls of Black Folk,W. E. B. Du Bois,1903,History and politics,FALSE
+Narrative of the Life of Frederick Douglass,Frederick Douglass,1845,Biography and memoir,FALSE
+Up from Slavery,Booker T. Washington,1901,Biography and memoir,FALSE
+The Autobiography of Benjamin Franklin,Benjamin Franklin,1791,Biography and memoir,FALSE
+Incidents in the Life of a Slave Girl,Harriet Jacobs,1861,Biography and memoir,FALSE
+The Story of My Life,Helen Keller,1903,Biography and memoir,FALSE
+On the Origin of Species,Charles Darwin,1859,Science and math,FALSE
+The Voyage of the Beagle,Charles Darwin,1839,Science and math,FALSE
+Relativity,Albert Einstein,1916,Science and math,FALSE
+The Elements,Euclid,c. 300 BC,Science and math,FALSE
+Calculus Made Easy,Silvanus P. Thompson,1910,Science and math,FALSE
+Agnes Grey,Anne Brontë,1847,Classic fiction,FALSE
+Shirley,Charlotte Brontë,1849,Classic fiction,FALSE
+The Professor,Charlotte Brontë,1857,Classic fiction,FALSE
+Hard Times,Charles Dickens,1854,Classic fiction,FALSE
+Little Dorrit,Charles Dickens,1857,Classic fiction,FALSE
+Our Mutual Friend,Charles Dickens,1865,Classic fiction,FALSE
+Nicholas Nickleby,Charles Dickens,1839,Classic fiction,FALSE
+Dombey and Son,Charles Dickens,1848,Classic fiction,FALSE
+The Pickwick Papers,Charles Dickens,1837,Classic fiction,FALSE
+Adam Bede,George Eliot,1859,Classic fiction,FALSE
+Daniel Deronda,George Eliot,1876,Classic fiction,FALSE
+The Return of the Native,Thomas Hardy,1878,Classic fiction,FALSE
+Under the Greenwood Tree,Thomas Hardy,1872,Classic fiction,FALSE
+Cranford,Elizabeth Gaskell,1853,Classic fiction,FALSE
+Wives and Daughters,Elizabeth Gaskell,1866,Classic fiction,FALSE
+Barchester Towers,Anthony Trollope,1857,Classic fiction,FALSE
+The Warden,Anthony Trollope,1855,Classic fiction,FALSE
+The Way We Live Now,Anthony Trollope,1875,Classic fiction,FALSE
+Evelina,Frances Burney,1778,Classic fiction,FALSE
+Tom Jones,Henry Fielding,1749,Classic fiction,FALSE
+The House of the Seven Gables,Nathaniel Hawthorne,1851,American fiction,FALSE
+Typee,Herman Melville,1846,American fiction,FALSE
+The Prince and the Pauper,Mark Twain,1881,American fiction,FALSE
+A Connecticut Yankee in King Arthur's Court,Mark Twain,1889,American fiction,FALSE
+Washington Square,Henry James,1880,American fiction,FALSE
+Daisy Miller,Henry James,1879,American fiction,FALSE
+The Ambassadors,Henry James,1903,American fiction,FALSE
+The Custom of the Country,Edith Wharton,1913,American fiction,FALSE
+Summer,Edith Wharton,1917,American fiction,FALSE
+Sister Carrie,Theodore Dreiser,1900,American fiction,FALSE
+McTeague,Frank Norris,1899,American fiction,FALSE
+The Song of the Lark,Willa Cather,1915,American fiction,FALSE
+The Magnificent Ambersons,Booth Tarkington,1918,American fiction,FALSE
+The Beautiful and Damned,F. Scott Fitzgerald,1922,American fiction,FALSE
+Arrowsmith,Sinclair Lewis,1925,American fiction,FALSE
+Jacob's Room,Virginia Woolf,1922,Modern fiction,FALSE
+The Voyage Out,Virginia Woolf,1915,Modern fiction,FALSE
+Women in Love,D. H. Lawrence,1920,Modern fiction,FALSE
+The Rainbow,D. H. Lawrence,1915,Modern fiction,FALSE
+Nostromo,Joseph Conrad,1904,Modern fiction,FALSE
+The Secret Agent,Joseph Conrad,1907,Modern fiction,FALSE
+The Good Soldier,Ford Madox Ford,1915,Modern fiction,FALSE
+The Forsyte Saga,John Galsworthy,1922,Modern fiction,FALSE
+The Castle of Otranto,Horace Walpole,1764,Gothic and horror,FALSE
+The Mysteries of Udolpho,Ann Radcliffe,1794,Gothic and horror,FALSE
+The King in Yellow,Robert W. Chambers,1895,Gothic and horror,FALSE
+The House on the Borderland,William Hope Hodgson,1908,Gothic and horror,FALSE
+The Last Man,Mary Shelley,1826,Science fiction,FALSE
+The First Men in the Moon,H. G. Wells,1901,Science fiction,FALSE
+The Food of the Gods,H. G. Wells,1904,Science fiction,FALSE
+Looking Backward,Edward Bellamy,1888,Science fiction,FALSE
+The Gods of Mars,Edgar Rice Burroughs,1918,Science fiction,FALSE
+The Mysterious Island,Jules Verne,1875,Science fiction,FALSE
+Around the World in Eighty Days,Jules Verne,1873,Adventure,FALSE
+Captain Blood,Rafael Sabatini,1922,Adventure,FALSE
+Scaramouche,Rafael Sabatini,1921,Adventure,FALSE
+The Prisoner of Zenda,Anthony Hope,1894,Adventure,FALSE
+She,H. Rider Haggard,1887,Adventure,FALSE
+The Sea Wolf,Jack London,1904,Adventure,FALSE
+Captains Courageous,Rudyard Kipling,1897,Adventure,FALSE
+Kim,Rudyard Kipling,1901,Adventure,FALSE
+The Black Arrow,Robert Louis Stevenson,1888,Adventure,FALSE
+The Memoirs of Sherlock Holmes,Arthur Conan Doyle,1893,Mystery,FALSE
+The Return of Sherlock Holmes,Arthur Conan Doyle,1905,Mystery,FALSE
+The Valley of Fear,Arthur Conan Doyle,1915,Mystery,FALSE
+The Secret Adversary,Agatha Christie,1922,Mystery,FALSE
+The Murder on the Links,Agatha Christie,1923,Mystery,FALSE
+The Leavenworth Case,Anna Katharine Green,1878,Mystery,FALSE
+The Circular Staircase,Mary Roberts Rinehart,1908,Mystery,FALSE
+Whose Body?,Dorothy L. Sayers,1923,Mystery,FALSE
+The Marvelous Land of Oz,L. Frank Baum,1904,Children's,FALSE
+Ozma of Oz,L. Frank Baum,1907,Children's,FALSE
+Anne of Avonlea,L. M. Montgomery,1909,Children's,FALSE
+Little Men,Louisa May Alcott,1871,Children's,FALSE
+Five Children and It,E. Nesbit,1902,Children's,FALSE
+The Railway Children,E. Nesbit,1906,Children's,FALSE
+The Princess and the Goblin,George MacDonald,1872,Children's,FALSE
+The Water-Babies,Charles Kingsley,1863,Children's,FALSE
+Rebecca of Sunnybrook Farm,Kate Douglas Wiggin,1903,Children's,FALSE
+Pollyanna,Eleanor H. Porter,1913,Children's,FALSE
+Resurrection,Leo Tolstoy,1899,World literature,FALSE
+The Gambler,Fyodor Dostoevsky,1866,World literature,FALSE
+The Possessed,Fyodor Dostoevsky,1872,World literature,FALSE
+A Sentimental Education,Gustave Flaubert,1869,World literature,FALSE
+Germinal,Émile Zola,1885,World literature,FALSE
+Père Goriot,Honoré de Balzac,1835,World literature,FALSE
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,1774,World literature,FALSE
+The Decameron,Giovanni Boccaccio,c. 1353,World literature,FALSE
+Hunger,Knut Hamsun,1890,World literature,FALSE
+Othello,William Shakespeare,c. 1603,Poetry and drama,FALSE
+The Tempest,William Shakespeare,c. 1611,Poetry and drama,FALSE
+Julius Caesar,William Shakespeare,c. 1599,Poetry and drama,FALSE
+Songs of Innocence and of Experience,William Blake,1794,Poetry and drama,FALSE
+Lyrical Ballads,William Wordsworth,1798,Poetry and drama,FALSE
+The Symposium,Plato,c. 380 BC,Philosophy,FALSE
+Confessions,Augustine,c. 400,Philosophy,FALSE
+Thus Spake Zarathustra,Friedrich Nietzsche,1883,Philosophy,FALSE
+The Social Contract,Jean-Jacques Rousseau,1762,Philosophy,FALSE
+The Communist Manifesto,Karl Marx and Friedrich Engels,1848,History and politics,FALSE
+Dorothy and the Wizard in Oz,L. Frank Baum,1908,Children's,FALSE
+The Road to Oz,L. Frank Baum,1909,Children's,FALSE
+The Emerald City of Oz,L. Frank Baum,1910,Children's,FALSE
+The Patchwork Girl of Oz,L. Frank Baum,1913,Children's,FALSE
+Tik-Tok of Oz,L. Frank Baum,1914,Children's,FALSE
+The Scarecrow of Oz,L. Frank Baum,1915,Children's,FALSE
+Rinkitink in Oz,L. Frank Baum,1916,Children's,FALSE
+The Lost Princess of Oz,L. Frank Baum,1917,Children's,FALSE
+The Tin Woodman of Oz,L. Frank Baum,1918,Children's,FALSE
+The Magic of Oz,L. Frank Baum,1919,Children's,FALSE
+Glinda of Oz,L. Frank Baum,1920,Children's,FALSE
+The Analects of Confucius (from the Chinese Classics),Confucius,c. 400s BC,Philosophy,FALSE
+"Dhammapada, a Collection of Verses",Unknown,Ancient,Philosophy,FALSE
+The Song Celestial,Unknown,Ancient,Philosophy,FALSE
+An Old Babylonian Version of the Gilgamesh Epic,Unknown,Ancient,Ancient and epic,FALSE
+The Arabian Nights Entertainments,Andrew Lang,1898,Ancient and epic,FALSE
+An Analysis of the Lever Escapement,Playtner,,Watches and clocks,FALSE
+A Treatise on Staff Making and Pivoting,Hall,,Watches and clocks,FALSE
+The Modern Clock,Goodrich,,Watches and clocks,FALSE
+Rules and Practice for Adjusting Watches,Kleinlein,,Watches and clocks,FALSE
+Watch and Clock Escapements,Anonymous,,Watches and clocks,FALSE
+"A Rudimentary Treatise on Clocks, Watches and Bells",Grimthorpe,,Watches and clocks,FALSE
+Time and Its Measurement,Arthur,,Watches and clocks,FALSE
+Time and Time-Tellers,Benson,,Watches and clocks,FALSE
+Time and Clocks,Cunynghame,,Watches and clocks,FALSE
+Time Telling through the Ages,Brearley,,Watches and clocks,FALSE
+How to keep bees,Comstock,,Beekeeping,FALSE
+Bee Keeping,Benton,,Beekeeping,FALSE
+Manual of the apiary,Cook,,Beekeeping,FALSE
+The honey bee,Benton,,Beekeeping,FALSE
+Improved Queen-Rearing,Alley,,Beekeeping,FALSE
+Wintering Bees in Cellars,Phillips,,Beekeeping,FALSE
+Bees,Phillips,,Beekeeping,FALSE
+Bee-keeping for profit,Morley,,Beekeeping,FALSE
+Bee Keeping for Profit. A New System of Bee Management (1880),Cotton,,Beekeeping,FALSE
+The apiary,Neighbor,,Beekeeping,FALSE
+"Bookbinding, and the Care of Books",Cockerell,,Bookbinding,FALSE
+Practical Bookbinding,Adam,,Bookbinding,FALSE
+The Art of Bookbinding,Zaehnsdorf,,Bookbinding,FALSE
+A Manual of the Art of Bookbinding,Nicholson,,Bookbinding,FALSE
+Bookbinding for beginners,Bean,,Bookbinding,FALSE
+Mending and Repair of Books,Brown,,Bookbinding,FALSE
+Bookbinding self taught,Davidson,,Bookbinding,FALSE
+Library Bookbinding,Bailey,,Bookbinding,FALSE
+Printing and bookbinding for schools,Vaughn,,Bookbinding,FALSE
+Notes on Bookbinding for Libraries,Dana,,Bookbinding,FALSE
+Handwork in Wood,Noyes,,Woodworking,FALSE
+Woodwork joints,Fairham,,Woodworking,FALSE
+A Course In Wood Turning,Milton,,Woodworking,FALSE
+Carpentry and woodwork,Foster,,Woodworking,FALSE
+Carpentry,Griffith,,Woodworking,FALSE
+Essentials of woodworking,Griffith,,Woodworking,FALSE
+Elementary woodworking,Foster,,Woodworking,FALSE
+Wood-working for Beginners,Wheeler,,Woodworking,FALSE
+Carpentry for Boys,Zerbe,,Woodworking,FALSE
+Rustic Carpentry,Hasluck,,Woodworking,FALSE
+The field and garden vegetables of America,Burr,,Gardening,FALSE
+"Old-Time Gardens, Newly Set Forth",Earle,,Gardening,FALSE
+The Home Acre,Roe,,Gardening,FALSE
+Gardening for the Million,Pink,,Gardening,FALSE
+The Culture of Vegetables and Flowers From Seeds and Roots,Sutton & Sons Ltd.,,Gardening,FALSE
+The Practical Garden-Book,Hunn,,Gardening,FALSE
+War Gardens,Free,,Gardening,FALSE
+The Vegetable Garden,Anonymous,,Gardening,FALSE
+Wood and garden,Jekyll,,Gardening,FALSE
+How and what to grow in a kitchen garden of one acre,Darlington,,Gardening,FALSE
+A Treatise on Simple Counterpoint in Forty Lessons,Lehmann,,Music and instruments,FALSE
+"Small gardens, and how to make the most of them",Biddle,,Gardening,FALSE
+Wood-Carving,Jack,,Woodworking,FALSE
+A Description of the Bar-and-Frame-Hive,Munn,,Beekeeping,FALSE
+Bib-li-op-e-gis-tic (Pertaining to the art of binding books.—Dibdin),Trow's Printing and Bookbinding Company,,Bookbinding,FALSE
+Chats on Old Clocks,Hayden,,Watches and clocks,FALSE
+Lessons in Music Form,Goetschius,,Music and instruments,FALSE
+A Garden with House Attached,Brooks,,Gardening,FALSE
+A Manual of Wood Carving,Leland,,Woodworking,FALSE
+Soft Candy for Bees,Gates,,Beekeeping,FALSE
+"The progress of the marbling art, from technical scientific principles",Halfer,,Bookbinding,FALSE
+"On the Origin of Clockwork, Perpetual Motion Devices, and the Compass",Price,,Watches and clocks,FALSE
+Piano tuning,Fischer,,Music and instruments,FALSE
+A woman's hardy garden,Ely,,Gardening,FALSE
+Elements of woodwork,King,,Woodworking,FALSE
+A Profitable Instruction of the Perfite Ordering of Bees,Hill,,Beekeeping,FALSE
+The Printed Book,Bouchot,,Bookbinding,FALSE
+"American Horological Journal, Vol. I, No. 1, July 1869",Miller,,Watches and clocks,FALSE
+Theory and Practice of Piano Construction,White,,Music and instruments,FALSE
+A-B-C of Gardening,Rexford,,Gardening,FALSE
+Elementary Course in Woodwork,Ross,,Woodworking,FALSE
+The Bee-keeper's Manual,Taylor,,Beekeeping,FALSE
+The Book,Davenport,,Bookbinding,FALSE
+Violin Making,Mayson,,Music and instruments,FALSE
+The English Flower Garden,Bright,,Gardening,FALSE
+Correlated courses in woodwork and mechanical drawing,Griffith,,Woodworking,FALSE
+Humanity to Honey-Bees,Nutt,,Beekeeping,FALSE
+Modern bookbindings,Prideaux,,Bookbinding,FALSE
+The Repairing & Restoration of Violins,Petherick,,Music and instruments,FALSE
+Colour in the flower garden,Jekyll,,Gardening,FALSE
+Elementary lathe practice,Palmateer,,Woodworking,FALSE
+The Bee-Master of Warrilow,Edwardes,,Beekeeping,FALSE
+The Bookbinder in Eighteenth-Century Williamsburg,Ford,,Bookbinding,FALSE
+The violin and the art of its construction,Riechers,,Music and instruments,FALSE
+The Flower Garden,Bennett,,Gardening,FALSE
+Woodworking Tools 1600-1900,Welsh,,Woodworking,FALSE
+The Bee Preserver,Gélieu,,Beekeeping,FALSE
+Handbook of violin playing,Schroeder,,Music and instruments,FALSE
+The Busy Woman's Garden Book,Bennett,,Gardening,FALSE
+Advanced Toy Making for Schools,Mitchell,,Woodworking,FALSE
+"Piano Playing, with Piano Questions Answered",Hofmann,,Music and instruments,FALSE
+The Book of Town & Window Gardening,Bardswell,,Gardening,FALSE
+The Appreciation of Music - Vol. 1 (of 3),Surette,,Music and instruments,FALSE
+Gardening for women,Wolseley,,Gardening,FALSE
+Violins and Violin Makers,Pearce,,Music and instruments,FALSE
+Instructions in gardening for ladies,Loudon,,Gardening,FALSE
+The Violin and Old Violin Makers,Clarke,,Music and instruments,FALSE
+The book of garden design,Thonger,,Gardening,FALSE
+The Violin,Hart,,Music and instruments,FALSE
+Making a garden of perennials,Egan,,Gardening,FALSE
+Essentials of Music Theory,Gardner,,Music and instruments,FALSE
+Music Notation and Terminology,Gehrkens,,Music and instruments,FALSE
+How to Write Music,Harris,,Music and instruments,FALSE
+Music as a Language,Home,,Music and instruments,FALSE
+Music,Spalding,,Music and instruments,FALSE

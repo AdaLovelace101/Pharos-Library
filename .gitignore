@@ -1,0 +1,5 @@
+_site/
+pg_catalog.csv
+*.part
+__pycache__/
+.vs/
