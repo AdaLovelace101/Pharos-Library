@@ -6,7 +6,7 @@ from pathlib import Path
 CATALOG_URL = "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv"
 MIRRORS = ["https://gutenberg.pglaf.org/cache/epub/{0}/pg{0}.epub",
            "https://aleph.gutenberg.org/cache/epub/{0}/pg{0}.epub"]
-BATCH = 551     # new books per run
+BATCH = 610    # new books per run
 TOPICS = ["science fiction", "detective", "adventure", "gothic", "children", "fantasy"]
 PAUSE = 2       # seconds between downloads, to be polite
 # Outdoor and homestead skills, by Gutenberg book number. They go on the Survival shelf.
@@ -121,7 +121,7 @@ def main():
         else:
             missing.append(title)
             failures += 1
-            if failures >= 3:
+            if failures >= 50:
                 print("\nThree books in a row failed, so I stopped. Check your connection.")
                 break
         time.sleep(PAUSE)
