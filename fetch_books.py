@@ -6,7 +6,7 @@ from pathlib import Path
 CATALOG_URL = "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv"
 MIRRORS = ["https://gutenberg.pglaf.org/cache/epub/{0}/pg{0}.epub",
            "https://aleph.gutenberg.org/cache/epub/{0}/pg{0}.epub"]
-BATCH = 500     # new books per run
+BATCH = 551     # new books per run
 TOPICS = ["science fiction", "detective", "adventure", "gothic", "children", "fantasy"]
 PAUSE = 2       # seconds between downloads, to be polite
 # Outdoor and homestead skills, by Gutenberg book number. They go on the Survival shelf.

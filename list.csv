@@ -173,7 +173,6 @@ Pygmalion,George Bernard Shaw,1913,Poetry and drama,FALSE
 Cyrano de Bergerac,Edmond Rostand,1897,Poetry and drama,FALSE
 The Republic,Plato,c. 375 BC,Philosophy,FALSE
 Apology,Plato,c. 390s BC,Philosophy,FALSE
-Nicomachean Ethics,Aristotle,c. 340 BC,Philosophy,FALSE
 Meditations,Marcus Aurelius,c. AD 170s,Philosophy,FALSE
 The Art of War,Sun Tzu,c. 400s BC,Philosophy,FALSE
 Tao Te Ching,Laozi,c. 300s BC,Philosophy,FALSE
@@ -182,20 +181,16 @@ Utopia,Thomas More,1516,Philosophy,FALSE
 Leviathan,Thomas Hobbes,1651,Philosophy,FALSE
 On Liberty,John Stuart Mill,1859,Philosophy,FALSE
 Beyond Good and Evil,Friedrich Nietzsche,1886,Philosophy,FALSE
-Walden,Henry David Thoreau,1854,Philosophy,FALSE
 A Vindication of the Rights of Woman,Mary Wollstonecraft,1792,History and politics,FALSE
 Common Sense,Thomas Paine,1776,History and politics,FALSE
 The Federalist Papers,"Hamilton, Madison and Jay",1788,History and politics,FALSE
-The Wealth of Nations,Adam Smith,1776,History and politics,FALSE
 Democracy in America,Alexis de Tocqueville,1835,History and politics,FALSE
 The Histories,Herodotus,c. 430 BC,History and politics,FALSE
 The Souls of Black Folk,W. E. B. Du Bois,1903,History and politics,FALSE
-Narrative of the Life of Frederick Douglass,Frederick Douglass,1845,Biography and memoir,FALSE
 Up from Slavery,Booker T. Washington,1901,Biography and memoir,FALSE
 The Autobiography of Benjamin Franklin,Benjamin Franklin,1791,Biography and memoir,FALSE
 Incidents in the Life of a Slave Girl,Harriet Jacobs,1861,Biography and memoir,FALSE
 The Story of My Life,Helen Keller,1903,Biography and memoir,FALSE
-On the Origin of Species,Charles Darwin,1859,Science and math,FALSE
 The Voyage of the Beagle,Charles Darwin,1839,Science and math,FALSE
 Relativity,Albert Einstein,1916,Science and math,FALSE
 The Elements,Euclid,c. 300 BC,Science and math,FALSE
@@ -420,3 +415,559 @@ Music Notation and Terminology,Gehrkens,,Music and instruments,FALSE
 How to Write Music,Harris,,Music and instruments,FALSE
 Music as a Language,Home,,Music and instruments,FALSE
 Music,Spalding,,Music and instruments,FALSE
+Little Brother,Cory Doctorow,2008,Science fiction,FALSE
+Makers,Cory Doctorow,2009,Science fiction,FALSE
+Down and Out in the Magic Kingdom,Cory Doctorow,2003,Science fiction,FALSE
+Eastern Standard Tribe,Cory Doctorow,2004,Science fiction,FALSE
+"Someone Comes to Town, Someone Leaves Town",Cory Doctorow,2005,Science fiction,FALSE
+The Hacker Crackdown,Bruce Sterling,1992,Computers and society,FALSE
+Free as in Freedom,Sam Williams,2002,Computers and society,FALSE
+Underground,Suelette Dreyfus,1997,Computers and society,FALSE
+The Chemical History of a Candle,Michael Faraday,1861,Science,FALSE
+Soap-Bubbles and the Forces Which Mould Them,C. V. Boys,1890,Science,FALSE
+On the Origin of Species By Means of Natural Selection,Charles Darwin,1859,Science,FALSE
+The Story of the Heavens,Robert Ball,1886,Science,FALSE
+Opticks,Isaac Newton,1704,Science,FALSE
+Insect Life,Jean-Henri Fabre,1901,Nature,FALSE
+The Life of the Spider,Jean-Henri Fabre,1912,Nature,FALSE
+The Natural History of Selborne,Gilbert White,1789,Nature,FALSE
+The Life of the Bee,Maurice Maeterlinck,1901,Nature,FALSE
+My First Summer in the Sierra,John Muir,1911,Nature,FALSE
+The Mountains of California,John Muir,1894,Nature,FALSE
+An Introduction to Mathematics,Alfred North Whitehead,1911,Mathematics,FALSE
+Amusements in Mathematics,Henry Ernest Dudeney,1917,Puzzles,FALSE
+Mathematical Essays and Recreations,Hermann Schubert,1898,Mathematics,FALSE
+The Game of Logic,Lewis Carroll,1886,Puzzles,FALSE
+"Walden, and On The Duty Of Civil Disobedience",Henry David Thoreau,1854,Philosophy,FALSE
+The Enchiridion,Epictetus,125,Philosophy,FALSE
+The Problems of Philosophy,Bertrand Russell,1912,Philosophy,FALSE
+The Nicomachean Ethics of Aristotle,Aristotle,-340,Philosophy,FALSE
+Essays of Michel de Montaigne,Michel de Montaigne,1580,Philosophy,FALSE
+"Narrative of the Life of Frederick Douglass, an American Slave",Frederick Douglass,1845,History,FALSE
+The Worst Journey in the World,Apsley Cherry-Garrard,1922,Exploration,FALSE
+South,Ernest Shackleton,1919,Exploration,FALSE
+Sailing Alone Around the World,Joshua Slocum,1900,Exploration,FALSE
+Twelve Years a Slave,Solomon Northup,1853,History,FALSE
+How the Other Half Lives,Jacob Riis,1890,History,FALSE
+An Inquiry into the Nature and Causes of the Wealth of Nations,Adam Smith,1776,Economics,FALSE
+The Art of Money Getting,P. T. Barnum,1880,Self-improvement,FALSE
+How to Live on 24 Hours a Day,Arnold Bennett,1908,Self-improvement,FALSE
+As a Man Thinketh,James Allen,1903,Self-improvement,FALSE
+The Elements of Style,William Strunk,1920,Writing,FALSE
+Handbook on Japanning,William N. Brown,1913,Crafts,FALSE
+Hand-Loom Weaving,Mattie Phipps Todd,1902,Crafts,FALSE
+Magic,Ellis Stanyon,1901,Hobbies,FALSE
+Curious Myths of the Middle Ages,Sabine Baring-Gould,1866,Curiosities,FALSE
+The Anatomy of Melancholy,Robert Burton,1621,Curiosities,FALSE
+Bulfinch's Mythology,Thomas Bulfinch,1855,Mythology,FALSE
+The Golden Bough,James George Frazer,1890,Mythology,FALSE
+Myths of the Norsemen,H. A. Guerber,1908,Mythology,FALSE
+Little Fuzzy,H. Beam Piper,1962,Science fiction,FALSE
+Space Viking,H. Beam Piper,1963,Science fiction,FALSE
+Deathworld,Harry Harrison,1960,Science fiction,FALSE
+The Status Civilization,Robert Sheckley,1960,Science fiction,FALSE
+The Notebooks of Leonardo Da Vinci,Leonardo da Vinci,1500,Science,FALSE
+The Mind and Its Education,George Herbert Betts,1916,Self-improvement,FALSE
+The Sleeper Awakes,H. G. Wells,1910,Science fiction,FALSE
+Lady Susan,Jane Austen,1871,Classic fiction,FALSE
+No Name,Wilkie Collins,1862,Mystery,FALSE
+The black tulip,Alexandre Dumas,,Adventure,FALSE
+The Historical Nights' Entertainment: First Series,Rafael Sabatini,,Adventure,FALSE
+Moon of Israel: A Tale of the Exodus,H. Rider Haggard,,Adventure,FALSE
+The Bride of Lammermoor,Walter Scott,,Adventure,FALSE
+The Lake Gun,James Fenimore Cooper,,Adventure,FALSE
+"Snowflakes and Sunbeams; Or, The Young Fur-traders: A Tale of the Far North",R. M. Ballantyne,,Adventure,FALSE
+In Freedom's Cause : A Story of Wallace and Bruce,G. A. Henty,,Adventure,FALSE
+Camille (La Dame aux Camilias),Alexandre Dumas,,Adventure,FALSE
+St. Martin's Summer,Rafael Sabatini,,Adventure,FALSE
+Red Eve,H. Rider Haggard,,Adventure,FALSE
+Increasing Human Efficiency in Business,Walter Scott,,Adventure,FALSE
+Autobiography of a Pocket-Handkerchief,James Fenimore Cooper,,Adventure,FALSE
+The Dog Crusoe and His Master: A Story of Adventure in the Western Prairies,R. M. Ballantyne,,Adventure,FALSE
+Won By the Sword : a tale of the Thirty Years' War,G. A. Henty,,Adventure,FALSE
+The Borgias,Alexandre Dumas,,Adventure,FALSE
+The Lion's Skin,Rafael Sabatini,,Adventure,FALSE
+Beatrice,H. Rider Haggard,,Adventure,FALSE
+The Black Dwarf,Walter Scott,,Adventure,FALSE
+New York,James Fenimore Cooper,,Adventure,FALSE
+The World of Ice,R. M. Ballantyne,,Adventure,FALSE
+A Knight of the White Cross: A Tale of the Siege of Rhodes,G. A. Henty,,Adventure,FALSE
+Cenci,Alexandre Dumas,,Adventure,FALSE
+The Trampling of the Lilies,Rafael Sabatini,,Adventure,FALSE
+Love Eternal,H. Rider Haggard,,Adventure,FALSE
+A Legend of Montrose,Walter Scott,,Adventure,FALSE
+The Monikins,James Fenimore Cooper,,Adventure,FALSE
+Martin Rattler,R. M. Ballantyne,,Adventure,FALSE
+The Lion of the North: A Tale of the Times of Gustavus Adolphus,G. A. Henty,,Adventure,FALSE
+Mary Stuart,Alexandre Dumas,,Adventure,FALSE
+The Life of Cesare Borgia,Rafael Sabatini,,Adventure,FALSE
+The Lady of Blossholme,H. Rider Haggard,,Adventure,FALSE
+Kenilworth,Walter Scott,,Adventure,FALSE
+Queen Victoria,Lytton Strachey,,Biography,FALSE
+"The Journal of a Tour to the Hebrides with Samuel Johnson, LL.D.",James Boswell,,Biography,FALSE
+Benjamin Franklin,Benjamin Franklin,,Biography,FALSE
+Memoirs of the Union's Three Great Civil War Generals,Ulysses Grant,,Biography,FALSE
+Theodore Roosevelt: An Autobiography,Theodore Roosevelt,,Biography,FALSE
+Mutual Aid: A Factor of Evolution,Petr Kropotkin,,Biography,FALSE
+Twenty Years at Hull House; with Autobiographical Notes,Jane Addams,,Biography,FALSE
+Eminent Victorians,Lytton Strachey,,Biography,FALSE
+"Critical Strictures on the New Tragedy of Elvira, Written by Mr. David Malloch",James Boswell,,Biography,FALSE
+State of the Union Addresses,Theodore Roosevelt,,Biography,FALSE
+The Conquest of Bread,Petr Kropotkin,,Biography,FALSE
+A New Conscience and an Ancient Evil,Jane Addams,,Biography,FALSE
+Letters to His Children,Theodore Roosevelt,,Biography,FALSE
+The place of anarchism in socialistic evolution,Petr Kropotkin,,Biography,FALSE
+Democracy and Social Ethics,Jane Addams,,Biography,FALSE
+The Naval War of 1812,Theodore Roosevelt,,Biography,FALSE
+Through the Brazilian Wilderness,Theodore Roosevelt,,Biography,FALSE
+Many Voices: Poems,E. Nesbit,,Children's,FALSE
+Sky Island,L. Frank Baum,,Children's,FALSE
+The Puzzle of Dickens's Last Plot,Andrew Lang,,Children's,FALSE
+Under the Lilacs,Louisa May Alcott,,Children's,FALSE
+Rilla of Ingleside,L. M. Montgomery,,Children's,FALSE
+The White People,Frances Hodgson Burnett,,Children's,FALSE
+Stolen Treasure,Howard Pyle,,Children's,FALSE
+In Homespun,E. Nesbit,,Children's,FALSE
+American Fairy Tales,L. Frank Baum,,Children's,FALSE
+A Collection of Ballads,Andrew Lang,,Children's,FALSE
+"A Modern Cinderella; Or, The Little Old Shoe, and Other Stories",Louisa May Alcott,,Children's,FALSE
+Further Chronicles of Avonlea,L. M. Montgomery,,Children's,FALSE
+A Lady of Quality,Frances Hodgson Burnett,,Children's,FALSE
+The Story of the Champions of the Round Table,Howard Pyle,,Children's,FALSE
+The Rainbow and the Rose,E. Nesbit,,Children's,FALSE
+The Sea Fairies,L. Frank Baum,,Children's,FALSE
+Grass of Parnassus,Andrew Lang,,Children's,FALSE
+Hospital Sketches,Louisa May Alcott,,Children's,FALSE
+Kilmeny of the Orchard,L. M. Montgomery,,Children's,FALSE
+T. Tembarom,Frances Hodgson Burnett,,Children's,FALSE
+"Pepper & Salt; or, Seasoning for Young Folk",Howard Pyle,,Children's,FALSE
+The Incomplete Amorist,E. Nesbit,,Children's,FALSE
+Mother Goose in Prose,L. Frank Baum,,Children's,FALSE
+Letters on Literature,Andrew Lang,,Children's,FALSE
+Work: A Story of Experience,Louisa May Alcott,,Children's,FALSE
+The Story Girl,L. M. Montgomery,,Children's,FALSE
+The Land of the Blue Flower,Frances Hodgson Burnett,,Children's,FALSE
+The Rose of Paradise,Howard Pyle,,Children's,FALSE
+All Round the Year,E. Nesbit,,Children's,FALSE
+Mary Louise,L. Frank Baum,,Children's,FALSE
+Letters to Dead Authors,Andrew Lang,,Children's,FALSE
+"On Picket Duty, and Other Tales",Louisa May Alcott,,Children's,FALSE
+The Mystery of Edwin Drood,Charles Dickens,,Classic fiction,FALSE
+Hunting Sketches,Anthony Trollope,,Classic fiction,FALSE
+Mary Barton,Elizabeth Gaskell,,Classic fiction,FALSE
+A pair of blue eyes,Thomas Hardy,,Classic fiction,FALSE
+The Lifted Veil,George Eliot,,Classic fiction,FALSE
+"A Reading of Life, with Other Poems",George Meredith,,Classic fiction,FALSE
+Jeanne D'Arc: Her Life And Death,Mrs. Oliphant,,Classic fiction,FALSE
+The Heir of Redclyffe,Charlotte Yonge,,Classic fiction,FALSE
+The Rise of Silas Lapham,William Dean Howells,,Classic fiction,FALSE
+Roderick Hudson,Henry James,,Classic fiction,FALSE
+The Touchstone,Edith Wharton,,Classic fiction,FALSE
+Alexander's Bridge,Willa Cather,,Classic fiction,FALSE
+The Secret Sharer,Joseph Conrad,,Classic fiction,FALSE
+The Dark Flower,John Galsworthy,,Classic fiction,FALSE
+The Grand Babylon Hôtel,Arnold Bennett,,Classic fiction,FALSE
+The Longest Journey,E. M. Forster,,Classic fiction,FALSE
+John Barleycorn,Jack London,,Classic fiction,FALSE
+Master Humphrey's Clock,Charles Dickens,,Classic fiction,FALSE
+The Prime Minister,Anthony Trollope,,Classic fiction,FALSE
+A House to Let,Elizabeth Gaskell,,Classic fiction,FALSE
+The Woodlanders,Thomas Hardy,,Classic fiction,FALSE
+Brother Jacob,George Eliot,,Classic fiction,FALSE
+An Essay on Comedy and the Uses of the Comic Spirit,George Meredith,,Classic fiction,FALSE
+Old Lady Mary: A Story of the Seen and the Unseen,Mrs. Oliphant,,Classic fiction,FALSE
+The Caged Lion,Charlotte Yonge,,Classic fiction,FALSE
+"Henry James, Jr.",William Dean Howells,,Classic fiction,FALSE
+The American,Henry James,,Classic fiction,FALSE
+The Reef,Edith Wharton,,Classic fiction,FALSE
+One of Ours,Willa Cather,,Classic fiction,FALSE
+The Shadow Line: A Confession,Joseph Conrad,,Classic fiction,FALSE
+The Freelands,John Galsworthy,,Classic fiction,FALSE
+The Grim Smile of the Five Towns,Arnold Bennett,,Classic fiction,FALSE
+The Contest in America,John Stuart Mill,,Economics and politics,FALSE
+The Theory of the Leisure Class,Thorstein Veblen,,Economics and politics,FALSE
+The Economic Consequences of the Peace,John Maynard Keynes,,Economics and politics,FALSE
+"On The Principles of Political Economy, and Taxation",David Ricardo,,Economics and politics,FALSE
+Essays on Political Economy,Frédéric Bastiat,,Economics and politics,FALSE
+Battles of English History,Henry George,,Economics and politics,FALSE
+The English Constitution,Walter Bagehot,,Economics and politics,FALSE
+Considerations on Representative Government,John Stuart Mill,,Economics and politics,FALSE
+An Inquiry into the Nature of Peace and the Terms of Its Perpetuation,Thorstein Veblen,,Economics and politics,FALSE
+A Treatise on Probability,John Maynard Keynes,,Economics and politics,FALSE
+What Is Free Trade?,Frédéric Bastiat,,Economics and politics,FALSE
+"Progress and Poverty, Volumes I and II",Henry George,,Economics and politics,FALSE
+Lombard Street: A Description of the Money Market,Walter Bagehot,,Economics and politics,FALSE
+Autobiography,John Stuart Mill,,Economics and politics,FALSE
+"The Place of Science in Modern Civilisation, and Other Essays",Thorstein Veblen,,Economics and politics,FALSE
+Sophisms of the Protectionists,Frédéric Bastiat,,Economics and politics,FALSE
+Utilitarianism,John Stuart Mill,,Economics and politics,FALSE
+"The instinct of workmanship, and the state of industrial arts",Thorstein Veblen,,Economics and politics,FALSE
+Essays on some unsettled Questions of Political Economy,John Stuart Mill,,Economics and politics,FALSE
+Our polar flight,Roald Amundsen,,Exploration,FALSE
+Eskimo Life,Fridtjof Nansen,,Exploration,FALSE
+How I found Livingstone,Henry M. Stanley,,Exploration,FALSE
+Missionary Travels and Researches in South Africa,David Livingstone,,Exploration,FALSE
+A Lady's Life in the Rocky Mountains,Isabella Bird,,Exploration,FALSE
+"Travels in West Africa: Congo Français, Corisco and Cameroons",Mary Kingsley,,Exploration,FALSE
+Records of a Family of Engineers,Robert Louis Stevenson,,Exploration,FALSE
+What Is Man? and Other Essays,Mark Twain,,Exploration,FALSE
+My Dark Companions and Their Strange Stories,Henry M. Stanley,,Exploration,FALSE
+Unbeaten Tracks in Japan,Isabella Bird,,Exploration,FALSE
+West African studies,Mary Kingsley,,Exploration,FALSE
+Father Damien: An Open Letter to the Reverend Dr. Hyde of Honolulu,Robert Louis Stevenson,,Exploration,FALSE
+"Tom Sawyer, Detective",Mark Twain,,Exploration,FALSE
+Through South Africa,Henry M. Stanley,,Exploration,FALSE
+The Golden Chersonese and the Way Thither,Isabella Bird,,Exploration,FALSE
+Island Nights' Entertainments,Robert Louis Stevenson,,Exploration,FALSE
+The Tragedy of Pudd'nhead Wilson,Mark Twain,,Exploration,FALSE
+Among the Tibetans,Isabella Bird,,Exploration,FALSE
+Fables,Robert Louis Stevenson,,Exploration,FALSE
+A Tramp Abroad,Mark Twain,,Exploration,FALSE
+The Hawaiian Archipelago,Isabella Bird,,Exploration,FALSE
+"The Merry Men, and Other Tales and Fables",Robert Louis Stevenson,,Exploration,FALSE
+"The $30,000 Bequest, and Other Stories",Mark Twain,,Exploration,FALSE
+The Englishwoman in America,Isabella Bird,,Exploration,FALSE
+"Lay Morals, and Other Papers",Robert Louis Stevenson,,Exploration,FALSE
+Life on the Mississippi,Mark Twain,,Exploration,FALSE
+Weir of Hermiston: An Unfinished Romance,Robert Louis Stevenson,,Exploration,FALSE
+The Man That Corrupted Hadleyburg,Mark Twain,,Exploration,FALSE
+Memories and Portraits,Robert Louis Stevenson,,Exploration,FALSE
+"Extracts from Adam's Diary, translated from the original ms.",Mark Twain,,Exploration,FALSE
+Edinburgh: Picturesque Notes,Robert Louis Stevenson,,Exploration,FALSE
+Is Shakespeare Dead?,Mark Twain,,Exploration,FALSE
+A Book of Strife in the Form of The Diary of an Old Soul,George MacDonald,,Fantasy and gothic,FALSE
+Don Rodriguez; Chronicles of Shadow Valley,Lord Dunsany,,Fantasy and gothic,FALSE
+"A Dream of John Ball; and, A King's Lesson",William Morris,,Fantasy and gothic,FALSE
+The Garden of Survival,Algernon Blackwood,,Fantasy and gothic,FALSE
+The Great God Pan,Arthur Machen,,Fantasy and gothic,FALSE
+Ghost Stories of an Antiquary,M. R. James,,Fantasy and gothic,FALSE
+David Elginbrod,George MacDonald,,Fantasy and gothic,FALSE
+Tales of War,Lord Dunsany,,Fantasy and gothic,FALSE
+Signs of Change,William Morris,,Fantasy and gothic,FALSE
+The Extra Day,Algernon Blackwood,,Fantasy and gothic,FALSE
+The Hill of Dreams,Arthur Machen,,Fantasy and gothic,FALSE
+Old Testament legends,M. R. James,,Fantasy and gothic,FALSE
+Sir Gibbie,George MacDonald,,Fantasy and gothic,FALSE
+The Book of Wonder,Lord Dunsany,,Fantasy and gothic,FALSE
+Chants for Socialists,William Morris,,Fantasy and gothic,FALSE
+A Prisoner in Fairyland (The Book That 'Uncle Paul' Wrote),Algernon Blackwood,,Fantasy and gothic,FALSE
+The Angels of Mons: The Bowmen and Other Legends of the War,Arthur Machen,,Fantasy and gothic,FALSE
+A Thin Ghost and Others,M. R. James,,Fantasy and gothic,FALSE
+Donal Grant,George MacDonald,,Fantasy and gothic,FALSE
+Fifty-One Tales,Lord Dunsany,,Fantasy and gothic,FALSE
+The Pilgrims of Hope and Chants for Socialists,William Morris,,Fantasy and gothic,FALSE
+The Centaur,Algernon Blackwood,,Fantasy and gothic,FALSE
+The House of Souls,Arthur Machen,,Fantasy and gothic,FALSE
+Robert Falconer,George MacDonald,,Fantasy and gothic,FALSE
+A Dreamer's Tales,Lord Dunsany,,Fantasy and gothic,FALSE
+Poems By the Way,William Morris,,Fantasy and gothic,FALSE
+Three John Silence Stories,Algernon Blackwood,,Fantasy and gothic,FALSE
+A Double Story,George MacDonald,,Fantasy and gothic,FALSE
+Time and the Gods,Lord Dunsany,,Fantasy and gothic,FALSE
+Three More John Silence Stories,Algernon Blackwood,,Fantasy and gothic,FALSE
+The Gods of Pegana,Lord Dunsany,,Fantasy and gothic,FALSE
+Memoirs of My Life and Writings,Edward Gibbon,,History,FALSE
+History of the Conquest of Peru,William Prescott,,History,FALSE
+Historic Handbook of the Northern Tour,Francis Parkman,,History,FALSE
+The History of the Peloponnesian War,Thucydides,,History,FALSE
+Plutarch: Lives of the noble Grecians and Romans,Plutarch,,History,FALSE
+Tacitus on Germany,Cornelius Tacitus,,History,FALSE
+Agesilaus,Xenophon,,History,FALSE
+The Life of Flavius Josephus,Flavius Josephus,,History,FALSE
+The Story of the Odyssey,Alfred John Church,,History,FALSE
+Legends of the Middle Ages,H. A. Guerber,,History,FALSE
+Ancient Man: The Beginning of Civilizations,Hendrik Van Loon,,History,FALSE
+Lays of Ancient Rome,Thomas Babington Macaulay,,History,FALSE
+Sartor Resartus: The Life and Opinions of Herr Teufelsdröckh,Thomas Carlyle,,History,FALSE
+"History of the Reign of Philip the Second, King of Spain, Vols. 1 and 2",William Prescott,,History,FALSE
+The Conspiracy of Pontiac and the Indian War after the Conquest of Canada,Francis Parkman,,History,FALSE
+Plutarch's Morals,Plutarch,,History,FALSE
+The Germany and the Agricola of Tacitus,Cornelius Tacitus,,History,FALSE
+The Cavalry General,Xenophon,,History,FALSE
+An Extract out of Josephus's Discourse to The Greeks Concerning Hades,Flavius Josephus,,History,FALSE
+Roman life in the days of Cicero,Alfred John Church,,History,FALSE
+The Book of the Epic: The World's Great Epics Told in Story,H. A. Guerber,,History,FALSE
+The Golden Book of the Dutch Navigators,Hendrik Van Loon,,History,FALSE
+"Macaulay's Life of Samuel Johnson, with a Selection from his Essay on Johnson",Thomas Babington Macaulay,,History,FALSE
+Life of John Sterling,Thomas Carlyle,,History,FALSE
+Vassall Morton: A Novel,Francis Parkman,,History,FALSE
+Plutarch's Romane Questions,Plutarch,,History,FALSE
+The Economist,Xenophon,,History,FALSE
+Stories from the Greek Tragedians,Alfred John Church,,History,FALSE
+Stories of the Wagner Opera,H. A. Guerber,,History,FALSE
+Tolerance,Hendrik Van Loon,,History,FALSE
+"On Heroes, Hero-Worship, and the Heroic in History",Thomas Carlyle,,History,FALSE
+The Book of Roses,Francis Parkman,,History,FALSE
+Piccadilly Jim,P. G. Wodehouse,,Humor,FALSE
+Three men in a boat (to say nothing of the dog),Jerome K. Jerome,,Humor,FALSE
+My Discovery of England,Stephen Leacock,,Humor,FALSE
+Something New,P. G. Wodehouse,,Humor,FALSE
+The Idle Thoughts of an Idle Fellow,Jerome K. Jerome,,Humor,FALSE
+Sunshine Sketches of a Little Town,Stephen Leacock,,Humor,FALSE
+A Damsel in Distress,P. G. Wodehouse,,Humor,FALSE
+Clocks,Jerome K. Jerome,,Humor,FALSE
+Arcadian Adventures with the Idle Rich,Stephen Leacock,,Humor,FALSE
+"Psmith, Journalist",P. G. Wodehouse,,Humor,FALSE
+Dreams,Jerome K. Jerome,,Humor,FALSE
+Moonbeams from the Larger Lunacy,Stephen Leacock,,Humor,FALSE
+Indiscretions of Archie,P. G. Wodehouse,,Humor,FALSE
+Evergreens,Jerome K. Jerome,,Humor,FALSE
+The Dawn of Canadian History : A Chronicle of Aboriginal Canada,Stephen Leacock,,Humor,FALSE
+Love Among the Chickens,P. G. Wodehouse,,Humor,FALSE
+Stage-Land,Jerome K. Jerome,,Humor,FALSE
+The Mariner of St. Malo : A chronicle of the voyages of Jacques Cartier,Stephen Leacock,,Humor,FALSE
+The Intrusion of Jimmy,P. G. Wodehouse,,Humor,FALSE
+Passing of the Third Floor Back,Jerome K. Jerome,,Humor,FALSE
+Nonsense Novels,Stephen Leacock,,Humor,FALSE
+The Little Nugget,P. G. Wodehouse,,Humor,FALSE
+The Cost of Kindness,Jerome K. Jerome,,Humor,FALSE
+The Hohenzollerns in America,Stephen Leacock,,Humor,FALSE
+Uneasy Money,P. G. Wodehouse,,Humor,FALSE
+Psmith in the City,P. G. Wodehouse,,Humor,FALSE
+The Man Upstairs and Other Stories,P. G. Wodehouse,,Humor,FALSE
+Three Men and a Maid,P. G. Wodehouse,,Humor,FALSE
+The Little Warrior,P. G. Wodehouse,,Humor,FALSE
+The Head of Kay's,P. G. Wodehouse,,Humor,FALSE
+The Gold Bat,P. G. Wodehouse,,Humor,FALSE
+The Coming of Bill,P. G. Wodehouse,,Humor,FALSE
+Are the Effects of Use and Disuse Inherited?,W. W. Rouse Ball,,Mathematics,FALSE
+"The Canterbury Puzzles, and Other Curious Problems",Henry Dudeney,,Mathematics,FALSE
+Elementary Illustrations of the Differential and Integral Calculus,Augustus De Morgan,,Mathematics,FALSE
+Essays on the Theory of Numbers,Richard Dedekind,,Mathematics,FALSE
+The Foundations of Geometry,David Hilbert,,Mathematics,FALSE
+Proposed Roads to Freedom,Bertrand Russell,,Mathematics,FALSE
+The Concept of Nature,Alfred North Whitehead,,Mathematics,FALSE
+Mathematical Recreations and Essays,W. W. Rouse Ball,,Mathematics,FALSE
+Folly Corner,Henry Dudeney,,Mathematics,FALSE
+On the study and difficulties of mathematics,Augustus De Morgan,,Mathematics,FALSE
+The Analysis of Mind,Bertrand Russell,,Mathematics,FALSE
+Science and the modern world,Alfred North Whitehead,,Mathematics,FALSE
+Political Ideals,Bertrand Russell,,Mathematics,FALSE
+An enquiry concerning the principles of natural knowledge,Alfred North Whitehead,,Mathematics,FALSE
+The Problem of China,Bertrand Russell,,Mathematics,FALSE
+The Practice and Theory of Bolshevism,Bertrand Russell,,Mathematics,FALSE
+Mysticism and Logic and Other Essays,Bertrand Russell,,Mathematics,FALSE
+Orthodoxy,G. K. Chesterton,,Mystery,FALSE
+The Lazy Tour of Two Idle Apprentices,Wilkie Collins,,Mystery,FALSE
+Beyond the City,Arthur Conan Doyle,,Mystery,FALSE
+Elusive Isabel,Jacques Futrelle,,Mystery,FALSE
+The Vanishing Man: A Detective Romance,R. Austin Freeman,,Mystery,FALSE
+The Kingdom of the Blind,E. Phillips Oppenheim,,Mystery,FALSE
+Bab: A Sub-Deb,Mary Roberts Rinehart,,Mystery,FALSE
+Heretics,G. K. Chesterton,,Mystery,FALSE
+No Thoroughfare,Wilkie Collins,,Mystery,FALSE
+Round the Red Lamp: Being Facts and Fancies of Medical Life,Arthur Conan Doyle,,Mystery,FALSE
+The Diamond Master,Jacques Futrelle,,Mystery,FALSE
+The Red Thumb Mark,R. Austin Freeman,,Mystery,FALSE
+The Zeppelin's Passenger,E. Phillips Oppenheim,,Mystery,FALSE
+The Street of Seven Stars,Mary Roberts Rinehart,,Mystery,FALSE
+What's Wrong with the World,G. K. Chesterton,,Mystery,FALSE
+Man and Wife,Wilkie Collins,,Mystery,FALSE
+The Vital Message,Arthur Conan Doyle,,Mystery,FALSE
+The Leak,Jacques Futrelle,,Mystery,FALSE
+The Uttermost Farthing: A Savant's Vendetta,R. Austin Freeman,,Mystery,FALSE
+Jeanne of the Marshes,E. Phillips Oppenheim,,Mystery,FALSE
+The Amazing Interlude,Mary Roberts Rinehart,,Mystery,FALSE
+Manalive,G. K. Chesterton,,Mystery,FALSE
+The Black Robe,Wilkie Collins,,Mystery,FALSE
+The New Revelation,Arthur Conan Doyle,,Mystery,FALSE
+The Mystery of 31 New Inn,R. Austin Freeman,,Mystery,FALSE
+The Tempting of Tavernake,E. Phillips Oppenheim,,Mystery,FALSE
+When a Man Marries,Mary Roberts Rinehart,,Mystery,FALSE
+The Ballad of the White Horse,G. K. Chesterton,,Mystery,FALSE
+A Rogue's Life,Wilkie Collins,,Mystery,FALSE
+The Great Boer War,Arthur Conan Doyle,,Mystery,FALSE
+John Thorndyke's Cases,R. Austin Freeman,,Mystery,FALSE
+Dangerous Days,Mary Roberts Rinehart,,Mystery,FALSE
+The Mason-Bees,Jean-Henri Fabre,,Nature,FALSE
+"Birds and Bees, Sharp Eyes, and Other Papers",John Burroughs,,Nature,FALSE
+Steep Trails,John Muir,,Nature,FALSE
+"The Arctic Prairies : a Canoe-Journey of 2,000 Miles in Search of the Caribou;",Ernest Thompson Seton,,Nature,FALSE
+The Famous Missions of California,W. H. Hudson,,Nature,FALSE
+The Pageant of Summer,Richard Jefferies,,Nature,FALSE
+Wild Life on the Rockies,Enos Mills,,Nature,FALSE
+Edge of the Jungle,William Beebe,,Nature,FALSE
+Bramble-Bees and Others,Jean-Henri Fabre,,Nature,FALSE
+Wake-Robin,John Burroughs,,Nature,FALSE
+The Yosemite,John Muir,,Nature,FALSE
+The Biography of a Grizzly,Ernest Thompson Seton,,Nature,FALSE
+Afoot in England,W. H. Hudson,,Nature,FALSE
+The Story of My Heart: An Autobiography,Richard Jefferies,,Nature,FALSE
+"Sketch of Dunbarton, New Hampshire",Enos Mills,,Nature,FALSE
+The Log of the Sun: A Chronicle of Nature's Year,William Beebe,,Nature,FALSE
+The Life of the Fly; With Which are Interspersed Some Chapters of Autobiography,Jean-Henri Fabre,,Nature,FALSE
+Winter Sunshine,John Burroughs,,Nature,FALSE
+Travels in Alaska,John Muir,,Nature,FALSE
+"Johnny Bear, and Other Stories from Lives of the Hunted",Ernest Thompson Seton,,Nature,FALSE
+Far Away and Long Ago: A History of My Early Life,W. H. Hudson,,Nature,FALSE
+The Life of the Fields,Richard Jefferies,,Nature,FALSE
+The Story of a Thousand-Year Pine,Enos Mills,,Nature,FALSE
+Jungle Peace,William Beebe,,Nature,FALSE
+More Hunting Wasps,Jean-Henri Fabre,,Nature,FALSE
+Birds and Poets : with Other Papers,John Burroughs,,Nature,FALSE
+Stickeen,John Muir,,Nature,FALSE
+"Monarch, the Big Bear of Tallac",Ernest Thompson Seton,,Nature,FALSE
+The Purple Land,W. H. Hudson,,Nature,FALSE
+The Open Air,Richard Jefferies,,Nature,FALSE
+The Rocky Mountain Wonderland,Enos Mills,,Nature,FALSE
+The Wonders of Instinct: Chapters in the Psychology of Insects,Jean-Henri Fabre,,Nature,FALSE
+Critias,Plato,,Philosophy,FALSE
+The Poetics of Aristotle,Aristotle,,Philosophy,FALSE
+The Critique of Pure Reason,Immanuel Kant,,Philosophy,FALSE
+An Enquiry Concerning the Principles of Morals,David Hume,,Philosophy,FALSE
+A Discourse of a Method for the Well Guiding of Reason,René Descartes,,Philosophy,FALSE
+On the Improvement of the Understanding,Benedictus de Spinoza,,Philosophy,FALSE
+Second Treatise of Government,John Locke,,Philosophy,FALSE
+The Essays of Arthur Schopenhauer; The Art of Literature,Arthur Schopenhauer,,Philosophy,FALSE
+Essays — First Series,Ralph Waldo Emerson,,Philosophy,FALSE
+The Varieties of Religious Experience: A Study in Human Nature,William James,,Philosophy,FALSE
+Democracy and Education: An Introduction to the Philosophy of Education,John Dewey,,Philosophy,FALSE
+L. Annaeus Seneca on Benefits,Lucius Annaeus Seneca,,Philosophy,FALSE
+Treatises on Friendship and Old Age,Marcus Tullius Cicero,,Philosophy,FALSE
+Timaeus,Plato,,Philosophy,FALSE
+The Categories,Aristotle,,Philosophy,FALSE
+"Literary and Philosophical Essays: French, German and Italian",Immanuel Kant,,Philosophy,FALSE
+Dialogues Concerning Natural Religion,David Hume,,Philosophy,FALSE
+Six metaphysical meditations,René Descartes,,Philosophy,FALSE
+Ethics,Benedictus de Spinoza,,Philosophy,FALSE
+Essays of Schopenhauer,Arthur Schopenhauer,,Philosophy,FALSE
+Essays — Second Series,Ralph Waldo Emerson,,Philosophy,FALSE
+A Sketch of the Life of Brig. Gen. Francis Marion and a History of His Brigade,William James,,Philosophy,FALSE
+Moral Principles in Education,John Dewey,,Philosophy,FALSE
+Apocolocyntosis,Lucius Annaeus Seneca,,Philosophy,FALSE
+"De Amicitia, Scipio's Dream",Marcus Tullius Cicero,,Philosophy,FALSE
+Lysis,Plato,,Philosophy,FALSE
+Politics: A Treatise on Government,Aristotle,,Philosophy,FALSE
+Fundamental Principles of the Metaphysic of Morals,Immanuel Kant,,Philosophy,FALSE
+A Treatise of Human Nature,David Hume,,Philosophy,FALSE
+The Philosophy of Spinoza,Benedictus de Spinoza,,Philosophy,FALSE
+The Basis of Morality,Arthur Schopenhauer,,Philosophy,FALSE
+Representative Men: Seven Lectures,Ralph Waldo Emerson,,Philosophy,FALSE
+Lamia,John Keats,,Poetry and drama,FALSE
+The Daemon of the World,Percy Bysshe Shelley,,Poetry and drama,FALSE
+Childe Harold's Pilgrimage,George Gordon Byron,,Poetry and drama,FALSE
+Idylls of the King,Alfred Tennyson,,Poetry and drama,FALSE
+An Introduction to the Study of Robert Browning's Poetry,Robert Browning,,Poetry and drama,FALSE
+A Boy's Will,Robert Frost,,Poetry and drama,FALSE
+The Countess Cathleen,W. B. Yeats,,Poetry and drama,FALSE
+Treatise on Parents and Children,Bernard Shaw,,Poetry and drama,FALSE
+Rosmersholm,Henrik Ibsen,,Poetry and drama,FALSE
+Shakespeare's Sonnets,William Shakespeare,,Poetry and drama,FALSE
+Poems 1817,John Keats,,Poetry and drama,FALSE
+The Witch of Atlas,Percy Bysshe Shelley,,Poetry and drama,FALSE
+Fugitive Pieces,George Gordon Byron,,Poetry and drama,FALSE
+The Princess,Alfred Tennyson,,Poetry and drama,FALSE
+A Blot in the 'Scutcheon,Robert Browning,,Poetry and drama,FALSE
+North of Boston,Robert Frost,,Poetry and drama,FALSE
+The Land of Heart's Desire,W. B. Yeats,,Poetry and drama,FALSE
+Misalliance,Bernard Shaw,,Poetry and drama,FALSE
+Pillars of Society,Henrik Ibsen,,Poetry and drama,FALSE
+Venus and Adonis,William Shakespeare,,Poetry and drama,FALSE
+"Enoch Arden, &c.",Alfred Tennyson,,Poetry and drama,FALSE
+Dramatic Romances,Robert Browning,,Poetry and drama,FALSE
+Mountain Interval,Robert Frost,,Poetry and drama,FALSE
+Stories of Red Hanrahan,W. B. Yeats,,Poetry and drama,FALSE
+The Dark Lady of the Sonnets,Bernard Shaw,,Poetry and drama,FALSE
+An Enemy of the People,Henrik Ibsen,,Poetry and drama,FALSE
+King Richard III,William Shakespeare,,Poetry and drama,FALSE
+Rosa Alchemica,W. B. Yeats,,Poetry and drama,FALSE
+Mrs. Warren's Profession,Bernard Shaw,,Poetry and drama,FALSE
+Ghosts: A Domestic Tragedy in Three Acts,Henrik Ibsen,,Poetry and drama,FALSE
+The Comedy of Errors,William Shakespeare,,Poetry and drama,FALSE
+The Secret Rose,W. B. Yeats,,Poetry and drama,FALSE
+On the various forces of nature and their relations to each other,Michael Faraday,,Science,FALSE
+On the Reception of the 'Origin of Species',Thomas Henry Huxley,,Science,FALSE
+Faraday as a Discoverer,John Tyndall,,Science,FALSE
+The Expression of the Emotions in Man and Animals,Charles Darwin,,Science,FALSE
+"The Rangers; or, The Tory's Daughter",D'Arcy Thompson,,Science,FALSE
+"Life and Matter: A Criticism of Professor Haeckel's ""Riddle of the Universe""",Oliver Lodge,,Science,FALSE
+Great Astronomers,Robert S. Ball,,Science,FALSE
+Side-Lights on Astronomy and Kindred Fields of Popular Science,Simon Newcomb,,Science,FALSE
+Astronomy for Amateurs,Camille Flammarion,,Science,FALSE
+Science and hypothesis,Henri Poincaré,,Science,FALSE
+The Autobiography of an Electron,Charles R. Gibson,,Science,FALSE
+Curiosities of the Sky,Garrett Serviss,,Science,FALSE
+On the Method of Zadig,Thomas Henry Huxley,,Science,FALSE
+The Glaciers of the Alps,John Tyndall,,Science,FALSE
+The Origin of Species by Means of Natural Selection,Charles Darwin,,Science,FALSE
+Pioneers of Science,Oliver Lodge,,Science,FALSE
+Time and Tide: A Romance of the Moon,Robert S. Ball,,Science,FALSE
+The Reminiscences of an Astronomer,Simon Newcomb,,Science,FALSE
+"Astronomical Myths: Based on Flammarions's ""History of the Heavens""",Camille Flammarion,,Science,FALSE
+Pictures of People,Charles R. Gibson,,Science,FALSE
+The Moon Metal,Garrett Serviss,,Science,FALSE
+The Rise and Progress of Palaeontology,Thomas Henry Huxley,,Science,FALSE
+Hours of Exercise in the Alps,John Tyndall,,Science,FALSE
+The Autobiography of Charles Darwin,Charles Darwin,,Science,FALSE
+The Ether of Space,Oliver Lodge,,Science,FALSE
+The Earth's Beginning,Robert S. Ball,,Science,FALSE
+Mysterious Psychic Forces,Camille Flammarion,,Science,FALSE
+"Americans, Drawn by Charles Dana Gibson",Charles R. Gibson,,Science,FALSE
+A Columbus of Space,Garrett Serviss,,Science,FALSE
+Lectures on Evolution,Thomas Henry Huxley,,Science,FALSE
+Sound,John Tyndall,,Science,FALSE
+"The Descent of Man, and Selection in Relation to Sex",Charles Darwin,,Science,FALSE
+Robur the Conqueror,Jules Verne,,Science fiction,FALSE
+Ann Veronica: A Modern Love Story,H. G. Wells,,Science fiction,FALSE
+Murder in the Gunroom,H. Beam Piper,,Science fiction,FALSE
+Christmas in Legend and Story: A Book for Boys and Girls,E. E. Smith,,Science fiction,FALSE
+The Efficiency Expert,Edgar Rice Burroughs,,Science fiction,FALSE
+The Runaway Skyscraper,Murray Leinster,,Science fiction,FALSE
+Readings in the History of Education: Mediaeval Universities,Andre Norton,,Science fiction,FALSE
+Beyond Lies the Wub,Philip K. Dick,,Science fiction,FALSE
+The Master of the World,Jules Verne,,Science fiction,FALSE
+"God, the Invisible King",H. G. Wells,,Science fiction,FALSE
+Genesis,H. Beam Piper,,Science fiction,FALSE
+Men Called Him Master,E. E. Smith,,Science fiction,FALSE
+Tarzan and the Golden Lion,Edgar Rice Burroughs,,Science fiction,FALSE
+Operation Terror,Murray Leinster,,Science fiction,FALSE
+Plague Ship,Andre Norton,,Science fiction,FALSE
+Beyond the Door,Philip K. Dick,,Science fiction,FALSE
+The fur country,Jules Verne,,Science fiction,FALSE
+The New Machiavelli,H. G. Wells,,Science fiction,FALSE
+Graveyard of Dreams,H. Beam Piper,,Science fiction,FALSE
+Triplanetary,E. E. Smith,,Science fiction,FALSE
+The Moon Maid,Edgar Rice Burroughs,,Science fiction,FALSE
+This World Is Taboo,Murray Leinster,,Science fiction,FALSE
+Star Born,Andre Norton,,Science fiction,FALSE
+The Crystal Crypt,Philip K. Dick,,Science fiction,FALSE
+The Blockade Runners,Jules Verne,,Science fiction,FALSE
+The Research Magnificent,H. G. Wells,,Science fiction,FALSE
+Time Crime,H. Beam Piper,,Science fiction,FALSE
+Spacehounds of IPC,E. E. Smith,,Science fiction,FALSE
+Tarzan and the Ant Men,Edgar Rice Burroughs,,Science fiction,FALSE
+Operation: Outer Space,Murray Leinster,,Science fiction,FALSE
+Ralestone Luck,Andre Norton,,Science fiction,FALSE
+The Defenders,Philip K. Dick,,Science fiction,FALSE
+"The schoolmistress, and other stories",Anton Chekhov,,Short stories,FALSE
+Yvette,Guy de Maupassant,,Short stories,FALSE
+The Voice of the City: Further Stories of the Four Million,O. Henry,,Short stories,FALSE
+Beasts and Super-Beasts,Saki,,Short stories,FALSE
+Fantastic Fables,Ambrose Bierce,,Short stories,FALSE
+"The Garden Party, and Other Stories",Katherine Mansfield,,Short stories,FALSE
+Thankful Blossom,Bret Harte,,Short stories,FALSE
+Swan Song,Anton Chekhov,,Short stories,FALSE
+"Bel Ami; Or, The History of a Scoundrel: A Novel",Guy de Maupassant,,Short stories,FALSE
+Options,O. Henry,,Short stories,FALSE
+The Unbearable Bassington,Saki,,Short stories,FALSE
+An Occurrence at Owl Creek Bridge,Ambrose Bierce,,Short stories,FALSE
+In a German Pension,Katherine Mansfield,,Short stories,FALSE
+By Shore and Sedge,Bret Harte,,Short stories,FALSE
+The sea-gull,Anton Chekhov,,Short stories,FALSE
+Pierre and Jean,Guy de Maupassant,,Short stories,FALSE
+Whirligigs,O. Henry,,Short stories,FALSE
+"The Toys of Peace, and Other Papers",Saki,,Short stories,FALSE
+The Devil's Dictionary,Ambrose Bierce,,Short stories,FALSE
+"Bliss, and other stories",Katherine Mansfield,,Short stories,FALSE
+Drift from Two Shores,Bret Harte,,Short stories,FALSE
+Ivanoff: A Play,Anton Chekhov,,Short stories,FALSE
+Strong as Death,Guy de Maupassant,,Short stories,FALSE
+Roads of Destiny,O. Henry,,Short stories,FALSE
+"Reginald in Russia, and Other Sketches",Saki,,Short stories,FALSE
+Maruja,Bret Harte,,Short stories,FALSE
+Uncle Vanya: Scenes from Country Life in Four Acts,Anton Chekhov,,Short stories,FALSE
+Mademoiselle Fifi,Guy de Maupassant,,Short stories,FALSE
+Heart of the West,O. Henry,,Short stories,FALSE
+Reginald,Saki,,Short stories,FALSE
+"The Wife, and Other Stories",Anton Chekhov,,Short stories,FALSE
+The Gentle Grafter,O. Henry,,Short stories,FALSE
